@@ -169,7 +169,7 @@
   },
   {
     "title": "Kubectl Secrets Enumeration Across All Namespaces",
-    "expression": "contains(event.category, 'process') && contains(event.type, 'start') && process.name == 'kubectl' && process.args && (contains(process.args, 'get') || contains(process.args, 'describe')) && (contains(process.args, 'secret') || contains(process.args, 'secrets')) && (contains(process.args, '--all-namespaces') || contains(process.args, '-A'))",
+    "expression": "contains(to_string(event.category), 'process') && contains(to_string(event.type), 'start') && to_string(process.name) == 'kubectl' && to_string(process.args) && (contains(to_string(process.args), 'get') || contains(to_string(process.args), 'describe')) && (contains(to_string(process.args), 'secret') || contains(to_string(process.args), 'secrets')) && (contains(to_string(process.args), '--all-namespaces') || contains(to_string(process.args), '-A'))",
     "severity": "high",
     "type": "auditbeat",
     "reference": "https://outline.cybersift.io/s/engineering/doc/kubectl-secrets-enumeration-across-all-namespaces-kqeixbpa8g"
