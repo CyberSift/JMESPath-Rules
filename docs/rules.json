@@ -583,6 +583,17 @@
     "log_source": "auditbeat"
   },
   {
+    "name": "Kubectl Secrets Enumeration Across All Namespaces",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "contains(to_string(event.category), 'process') && contains(to_string(event.type), 'start') && to_string(process.name) == 'kubectl' && to_string(process.args) && (contains(to_string(process.args), 'get') || contains(to_string(process.args), 'describe')) && (contains(to_string(process.args), 'secret') || contains(to_string(process.args), 'secrets')) && (contains(to_string(process.args), '--all-namespaces') || contains(to_string(process.args), '-A'))",
+    "version": "1.0",
+    "path": "rules/detection/high/linux.json",
+    "reference": "https://outline.cybersift.io/s/engineering/doc/kubectl-secrets-enumeration-across-all-namespaces-kqeixbpa8g",
+    "log_source": "auditbeat"
+  },
+  {
     "name": "NetScaler ADC - Administrative User, Group, or Command Policy Modified",
     "type": "detection",
     "severity": "high",
@@ -1790,6 +1801,28 @@
     "version": "1.0",
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/krbtgt-delegation-backdoor-kvrT1hgdiZ",
+    "log_source": "windows"
+  },
+  {
+    "name": "Lateral Movement via Startup Folder",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "to_string(event.code) == '4663' && (contains(to_string(winlog.event_data.ObjectName), '\\\\Start Menu\\\\Programs\\\\Startup\\\\') || contains(to_string(winlog.event_data.ObjectName), '\\\\Start Menu\\\\Programs\\\\StartUp\\\\')) && (to_string(winlog.event_data.AccessMask) == '0x2' || to_string(winlog.event_data.AccessMask) == '0x4' || to_string(winlog.event_data.AccessMask) == '0x6' || to_string(winlog.event_data.AccessMask) == '0x10000') && (to_string(winlog.event_data.ProcessName) == 'System' || ends_with(to_string(winlog.event_data.ProcessName), '\\\\mstsc.exe'))",
+    "version": "1.0",
+    "path": "rules/detection/high/windows.json",
+    "reference": "https://outline.cybersift.io/s/engineering/doc/lateral-movement-via-startup-folder-zZ7S3bcWAu",
+    "log_source": "windows"
+  },
+  {
+    "name": "Creation or Modification of Domain Backup DPAPI private key",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "to_string(event.code) == '4688' && (contains(to_string(winlog.event_data.CommandLine), 'backupkeys') || contains(to_string(winlog.event_data.CommandLine), 'lsadump') || contains(to_string(winlog.event_data.CommandLine), 'ntds_capi'))",
+    "version": "1.0",
+    "path": "rules/detection/high/windows.json",
+    "reference": "https://outline.cybersift.io/s/engineering/doc/creation-or-modification-of-domain-backup-dpapi-private-key-vo3y5FhcAn",
     "log_source": "windows"
   },
   {
