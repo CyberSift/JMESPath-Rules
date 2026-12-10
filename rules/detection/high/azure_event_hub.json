@@ -40,5 +40,12 @@
     "severity": "high",
     "type": "azure_event_hub",
     "reference": "https://outline.cybersift.io/s/fa41fd70-79a6-4bf1-bae7-c6d9bb9dd512"
+  },
+  {
+    "title": "AI Attack Tool User Agent in Entra ID",
+    "expression": "contains(to_string(properties.userAgent), 'artex') || contains(to_string(properties.userAgent), 'ARTEX') || contains(to_string(properties.userAgent), 'ARTeX') || contains(to_string(properties.userAgent), 'ArtEx') || contains(to_string(properties.userAgent), 'scopeweaver') || contains(to_string(properties.userAgent), 'spa-api-recon') || contains(to_string(properties.userAgent), 'antifox') || contains(to_string(properties.userAgent), 'norma/') || contains(to_string(properties.userAgent), 'azure-toolkit/') || contains(to_string(properties.userAgent), 'ReconProbe/')",
+    "severity": "high",
+    "type": "azure_event_hub",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/ai-attack-tool-user-agent-in-entra-id-h5QQgRKPTP"
   }
 ]
