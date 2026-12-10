@@ -607,5 +607,12 @@
     "severity": "high",
     "type": "windows",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/artex-win-01b-database-service-directly-starts-powershell-a-lolbin-or-a-discovery-tool-l6IJPhmtdD"
+  },
+  {
+    "title": "IIS app pool account starting a SYSTEM process (Potato-style escalation)",
+    "expression": "to_string(event.code) == '4688' && to_string(winlog.event_data.SubjectDomainName) == 'IIS APPPOOL' && to_string(winlog.event_data.TargetUserSid) == 'S-1-5-18'",
+    "severity": "high",
+    "type": "windows",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/iis-app-pool-account-starting-a-system-process-potato-style-escalation-03RBo1cMNZ"
   }
 ]
