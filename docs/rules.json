@@ -132,6 +132,17 @@
     "log_source": "azure_event_hub"
   },
   {
+    "name": "AI Attack Tool User Agent in Entra ID",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "contains(to_string(properties.userAgent), 'artex') || contains(to_string(properties.userAgent), 'ARTEX') || contains(to_string(properties.userAgent), 'ARTeX') || contains(to_string(properties.userAgent), 'ArtEx') || contains(to_string(properties.userAgent), 'scopeweaver') || contains(to_string(properties.userAgent), 'spa-api-recon') || contains(to_string(properties.userAgent), 'antifox') || contains(to_string(properties.userAgent), 'norma/') || contains(to_string(properties.userAgent), 'azure-toolkit/') || contains(to_string(properties.userAgent), 'ReconProbe/')",
+    "version": "1.0",
+    "path": "rules/detection/high/azure_event_hub.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/ai-attack-tool-user-agent-in-entra-id-h5QQgRKPTP",
+    "log_source": "azure_event_hub"
+  },
+  {
     "name": "Checkpoint - Log Exporter/SIEM Configuration Modified or Deleted",
     "type": "detection",
     "severity": "high",
@@ -814,6 +825,17 @@
     "log_source": "o365"
   },
   {
+    "name": "AI Attack Tool User Agent in Office 365 Activity",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "contains(to_string(properties.userAgent), 'artex') || contains(to_string(properties.userAgent), 'ARTEX') || contains(to_string(properties.userAgent), 'ARTeX') || contains(to_string(properties.userAgent), 'ArtEx') || contains(to_string(properties.userAgent), 'scopeweaver') || contains(to_string(properties.userAgent), 'spa-api-recon') || contains(to_string(properties.userAgent), 'antifox') || contains(to_string(properties.userAgent), 'norma/') || contains(to_string(properties.userAgent), 'azure-toolkit/') || contains(to_string(properties.userAgent), 'ReconProbe/')",
+    "version": "1.0",
+    "path": "rules/detection/high/o365.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/ai-attack-tool-user-agent-in-office-365-activity-U9LejVx2qp",
+    "log_source": "o365"
+  },
+  {
     "name": "SONICWALL - Successful VPN Authentication",
     "type": "detection",
     "severity": "high",
@@ -1100,14 +1122,14 @@
     "log_source": "windows"
   },
   {
-    "name": "Windows Server Update Service Spawning Suspicious Processes",
+    "name": "Web Service Spawns Shell, LOLBin or Discovery Tool",
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "to_string(event.code) == '4688' && (ends_with(to_string(winlog.event_data.ParentProcessName), 'w3wp.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'wsusservice.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'WsusService.exe')) && (ends_with(to_string(winlog.event_data.NewProcessName), 'cmd.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'powershell.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'pwsh.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'powershell_ise.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'wscript.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'cscript.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'mshta.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'rundll32.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'regsvr32.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'certutil.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'bitsadmin.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'msbuild.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'schtasks.exe') || ends_with(to_string(winlog.event_data.NewProcessName), '\\\\net.exe') || ends_with(to_string(winlog.event_data.NewProcessName), '\\\\net1.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'curl.exe'))",
+    "expression": "to_string(event.code) == '4688' && (ends_with(to_string(winlog.event_data.ParentProcessName), 'w3wp.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'WsusService.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'wsusservice.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'php-cgi.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'httpd.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'nginx.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'tomcat8.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'tomcat9.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'tomcat10.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'Tomcat9.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'Tomcat10.exe')) && (ends_with(to_string(winlog.event_data.NewProcessName), 'cmd.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'powershell.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'pwsh.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'powershell_ise.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'wscript.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'cscript.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'mshta.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'rundll32.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'regsvr32.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'certutil.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'bitsadmin.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'msbuild.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'schtasks.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'curl.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'net1.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'whoami.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'systeminfo.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'ipconfig.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'hostname.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'tasklist.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'nltest.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'quser.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'netstat.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'nslookup.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'wmic.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'reg.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'arp.exe') || (ends_with(to_string(winlog.event_data.NewProcessName), 'net.exe') && !ends_with(to_string(winlog.event_data.NewProcessName), 'dotnet.exe'))) && !(starts_with(to_string(winlog.event_data.CommandLine), 'C:') && contains(to_string(winlog.event_data.CommandLine), 'batch') && contains(to_string(winlog.event_data.CommandLine), '.bat'))",
     "version": "1.0",
     "path": "rules/detection/high/windows.json",
-    "reference": "https://outline.cybersift.io/s/engineering/doc/wsus-rce-process-spawn-eSOw85ftEz",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/web-service-spawns-shell-lolbin-or-discovery-tool-eSOw85ftEz",
     "log_source": "windows"
   },
   {
@@ -1599,7 +1621,7 @@
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "to_string(event.code) == '4688' && (ends_with(to_string(winlog.event_data.NewProcessName), 'certutil.exe') || contains(to_string(winlog.event_data.CommandLine), 'certutil')) && (contains(to_string(winlog.event_data.CommandLine), '-urlcache') || contains(to_string(winlog.event_data.CommandLine), '-split') || contains(to_string(winlog.event_data.CommandLine), '-decode')) && (contains(to_string(winlog.event_data.CommandLine), 'http:') || contains(to_string(winlog.event_data.CommandLine), 'https:'))",
+    "expression": "to_string(event.code) == '4688' && (ends_with(to_string(winlog.event_data.NewProcessName), 'certutil.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'CertUtil.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'CERTUTIL.EXE') || contains(to_string(winlog.event_data.CommandLine), 'certutil')) && (contains(to_string(winlog.event_data.CommandLine), 'urlcache') || contains(to_string(winlog.event_data.CommandLine), 'URLCache') || contains(to_string(winlog.event_data.CommandLine), 'UrlCache') || contains(to_string(winlog.event_data.CommandLine), 'split') || contains(to_string(winlog.event_data.CommandLine), 'verifyctl') || contains(to_string(winlog.event_data.CommandLine), 'decode')) && (contains(to_string(winlog.event_data.CommandLine), 'http:') || contains(to_string(winlog.event_data.CommandLine), 'https:') || contains(to_string(winlog.event_data.CommandLine), 'HTTP:') || contains(to_string(winlog.event_data.CommandLine), 'HTTPS:'))",
     "version": "1.0",
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/cf440146-54ca-4839-97c1-d1661f0bd016",
@@ -1845,6 +1867,39 @@
     "version": "1.0",
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/artex-win-01b-database-service-directly-starts-powershell-a-lolbin-or-a-discovery-tool-l6IJPhmtdD",
+    "log_source": "windows"
+  },
+  {
+    "name": "IIS app pool account starting a SYSTEM process (Potato-style escalation)",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "to_string(event.code) == '4688' && to_string(winlog.event_data.SubjectDomainName) == 'IIS APPPOOL' && to_string(winlog.event_data.TargetUserSid) == 'S-1-5-18'",
+    "version": "1.0",
+    "path": "rules/detection/high/windows.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/iis-app-pool-account-starting-a-system-process-potato-style-escalation-03RBo1cMNZ",
+    "log_source": "windows"
+  },
+  {
+    "name": "IIS module installed from a DLL outside inetsrv",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "to_string(event.code) == '4688' && (((ends_with(to_string(winlog.event_data.NewProcessName), 'appcmd.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'APPCMD.EXE')) && (contains(to_string(winlog.event_data.CommandLine), 'install module') || contains(to_string(winlog.event_data.CommandLine), 'add module') || contains(to_string(winlog.event_data.CommandLine), 'globalModules'))) || contains(to_string(winlog.event_data.CommandLine), 'New-WebGlobalModule')) && !contains(to_string(winlog.event_data.CommandLine), '\\\\System32\\\\inetsrv\\\\') && !contains(to_string(winlog.event_data.CommandLine), '\\\\system32\\\\inetsrv\\\\')",
+    "version": "1.0",
+    "path": "rules/detection/high/windows.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/iis-module-installed-from-a-dll-outside-inetsrv-h7VEYzl0f3",
+    "log_source": "windows"
+  },
+  {
+    "name": "Cryptominer command line",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "to_string(event.code) == '4688' && (contains(to_string(winlog.event_data.CommandLine), 'stratum+tcp') || contains(to_string(winlog.event_data.CommandLine), 'stratum+ssl') || contains(to_string(winlog.event_data.CommandLine), 'stratum2+tcp') || contains(to_string(winlog.event_data.CommandLine), 'donate-level') || contains(to_string(winlog.event_data.CommandLine), 'xmrig') || contains(to_string(winlog.event_data.CommandLine), 'XMRig') || contains(to_string(winlog.event_data.CommandLine), 'XMRIG'))",
+    "version": "1.0",
+    "path": "rules/detection/high/windows.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/cryptominer-command-line-48HOvHNkKz",
     "log_source": "windows"
   },
   {
@@ -2615,6 +2670,28 @@
     "version": "1.0",
     "path": "rules/detection/medium/windows.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/gpo-access-by-non-admin-user-0B9qMf4g7j",
+    "log_source": "windows"
+  },
+  {
+    "name": "Shell or admin tool reading web, cloud or SSH secrets",
+    "type": "detection",
+    "severity": "medium",
+    "description": "",
+    "expression": "to_string(event.code) == '4688' && ((ends_with(to_string(winlog.event_data.NewProcessName), 'appcmd.exe') && contains(to_string(winlog.event_data.CommandLine), 'list') && (contains(to_string(winlog.event_data.CommandLine), '/text:*') || contains(to_string(winlog.event_data.CommandLine), 'password') || contains(to_string(winlog.event_data.CommandLine), '/config'))) || ((ends_with(to_string(winlog.event_data.NewProcessName), 'cmd.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'powershell.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'pwsh.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'findstr.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'FINDSTR.EXE') || ends_with(to_string(winlog.event_data.NewProcessName), 'certutil.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'more.com') || ends_with(to_string(winlog.event_data.NewProcessName), 'xcopy.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'robocopy.exe')) && (contains(to_string(winlog.event_data.CommandLine), 'web.config') || contains(to_string(winlog.event_data.CommandLine), 'Web.config') || contains(to_string(winlog.event_data.CommandLine), 'appsettings.json') || contains(to_string(winlog.event_data.CommandLine), 'applicationHost.config') || contains(to_string(winlog.event_data.CommandLine), 'applicationhost.config') || contains(to_string(winlog.event_data.CommandLine), 'connectionString') || contains(to_string(winlog.event_data.CommandLine), 'ConnectionString') || contains(to_string(winlog.event_data.CommandLine), 'machineKey') || contains(to_string(winlog.event_data.CommandLine), 'MachineKey') || contains(to_string(winlog.event_data.CommandLine), 'validationKey') || contains(to_string(winlog.event_data.CommandLine), 'ecryptionKey') || contains(to_string(winlog.event_data.CommandLine), 'ncryptionKey') || contains(to_string(winlog.event_data.CommandLine), 'DATABASE_URL') || contains(to_string(winlog.event_data.CommandLine), 'AWS_SECRET') || contains(to_string(winlog.event_data.CommandLine), 'AWS_ACCESS') || contains(to_string(winlog.event_data.CommandLine), 'AKIA') || contains(to_string(winlog.event_data.CommandLine), 'id_rsa') || contains(to_string(winlog.event_data.CommandLine), '.aws') || contains(to_string(winlog.event_data.CommandLine), '.azure') || contains(to_string(winlog.event_data.CommandLine), '.git-credentials') || contains(to_string(winlog.event_data.CommandLine), 'unattend.xml') || contains(to_string(winlog.event_data.CommandLine), 'Unattend.xml')))) && !contains(to_string(winlog.event_data.CommandLine), 'appCmd.exe') && !contains(to_string(winlog.event_data.CommandLine), ' -sftp ')",
+    "version": "1.0",
+    "path": "rules/detection/medium/windows.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/shell-or-admin-tool-reading-web-cloud-or-ssh-secrets-yixYW93brd",
+    "log_source": "windows"
+  },
+  {
+    "name": "IIS Worker Process Compiling VB.NET Code (Possible NemesIIS Exploitation)",
+    "type": "detection",
+    "severity": "medium",
+    "description": "",
+    "expression": "to_string(event.code) == '4688' && ends_with(to_string(winlog.event_data.ParentProcessName), 'w3wp.exe') && (ends_with(to_string(winlog.event_data.NewProcessName), 'vbc.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'VBC.EXE') || ends_with(to_string(winlog.event_data.NewProcessName), 'Vbc.exe')) && !contains(to_string(winlog.event_data.CommandLine), '\\\\ProgramData\\\\Infor\\\\Temp\\\\QAA\\\\')",
+    "version": "1.0",
+    "path": "rules/detection/medium/windows.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/iis-worker-process-compiling-vbnet-code-possible-nemesiis-exploitation-bwQyzLwkSS",
     "log_source": "windows"
   },
   {
