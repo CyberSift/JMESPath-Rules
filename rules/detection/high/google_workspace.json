@@ -1,6 +1,6 @@
 [
   {
-    "title": "Potentially Unauthorized Gmail Route / Message Security Rule Change",
+    "title": "Google Workspace Potentially Unauthorized Gmail Route / Message Security Rule Change",
     "expression": "event.dataset == 'google_workspace.admin' && (event.action == 'CREATE_GMAIL_SETTING' || event.action == 'CHANGE_GMAIL_SETTING') && google_workspace.event.type == 'EMAIL_SETTINGS' && (google_workspace.admin.setting.name == 'EMAIL_ROUTE' || google_workspace.admin.setting.name == 'MESSAGE_SECURITY_RULE')",
     "severity": "high",
     "type": "google_workspace",
@@ -33,5 +33,12 @@
     "severity": "high",
     "type": "google_workspace",
     "reference": "https://outline.cybersift.io/s/engineering/doc/google-workspace-known-threat-user-login-attempt-rCNJTQ5M9z"
+  },
+  {
+    "title": "Google Workspace Sensitive Email Monitoring and Mail Routing Configuration",
+    "expression": "to_string(event.action)=='CREATE_EMAIL_MONITOR' || to_string(event.action)=='MAIL_ROUTING_DESTINATION_ADDED'",
+    "severity": "high",
+    "type": "google_workspace",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/google-workspace-sensitive-email-monitoring-and-mail-routing-configuration-RqJmewQXqi"
   }
 ]
