@@ -1,7 +1,7 @@
 [
  {
     "title": "FortiGate Administrator Login [Audit]",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && to_string(action)=='login'",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && to_string(action)=='login'",
     "severity": "info",
     "type": "syslog",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/fortigate-administrator-login-audit-nGeDriBcm3"
