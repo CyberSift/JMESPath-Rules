@@ -1,0 +1,9 @@
+[
+ {
+    "title": "FortiGate Administrative Configuration Change",
+    "expression": "(\"cybersift.parser.vendor\" == 'Fortigate' && (to_string(logid)=='0100032102' || to_string(logid)=='0100044547'))",
+    "severity": "low",
+    "type": "syslog",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/fortigate-administrative-configuration-change-sT4ilsNQ45"
+ }
+]
