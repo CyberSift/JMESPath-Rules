@@ -1,44 +1,51 @@
 [
  {
     "title": "FortiGate Firewall Policy Creation from External Source IP",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && subtype == 'system' && action == 'Add' && contains(to_string(msg), 'firewall.policy') && to_string(UiSourceInternal) == 'false'",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && subtype == 'system' && action == 'Add' && contains(to_string(msg), 'firewall.policy') && to_string(UiSourceInternal) == 'false'",
     "severity": "high",
     "type": "syslog",
     "reference": "https://outline.cybersift.io/s/697eaccc-2460-4c0e-9c3d-bc3c094b083e"
  },
  {
     "title": "FortiGate SSL VPN Settings Modified",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && subtype == 'system' && action == 'Edit' && contains(to_string(msg), 'vpn.ssl.settings')",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && subtype == 'system' && action == 'Edit' && contains(to_string(msg), 'vpn.ssl.settings')",
     "severity": "high",
     "type": "syslog",
     "reference": "https://outline.cybersift.io/s/0d7bdae2-e8f3-44c3-b58a-8b1171afdb1d"
   },
   {
     "title": "FortiGate Admin Account Creation",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && type == 'event' && subtype == 'system' && contains(to_string(msg), 'Add system.admin')",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && type == 'event' && subtype == 'system' && contains(to_string(msg), 'Add system.admin')",
     "severity": "high",
     "type": "syslog",
     "reference": "https://outline.cybersift.io/s/engineering/doc/fortigate-admin-account-creation-HKgA4EUie7"
   },
   {
     "title": "FortiGate Suspicious SSO or Config Download",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && type == 'event' && subtype == 'system' && (contains(to_string(msg), 'sso') || contains(to_string(msg), 'downloaded'))",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && type == 'event' && subtype == 'system' && (contains(to_string(msg), 'sso') || contains(to_string(msg), 'downloaded'))",
     "severity": "high",
     "type": "syslog",
     "reference": "https://outline.cybersift.io/s/engineering/doc/fortigate-suspicious-sso-or-config-download-XGRKn7Lm2n"
   },
   {
     "title": "FortiGate Suspicious External CAPWAP Access",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && contains(['5246', '5247', '5248', '5249'], to_string(DestinationPort)) && to_string(isInternalFlow) == 'false' && action != 'deny'",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && contains(['5246', '5247', '5248', '5249'], to_string(DestinationPort)) && to_string(isInternalFlow) == 'false' && action != 'deny'",
     "severity": "high",
     "type": "syslog",
     "reference": "https://outline.cybersift.io/s/fbfd8f1a-25c4-4d74-8c7d-9139b27aef49"
   },
   {
     "title": "FortiGate Overly Permissive Firewall Policy Created",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && to_string(logid) == '0100044547' && to_string(cfgpath) == 'firewall.policy' && (to_string(action) == 'Add' || to_string(action) == 'Edit') && (contains(to_string(cfgattr), 'srcaddr[all]') || contains(to_string(cfgattr), 'dstaddr[all]') || contains(to_string(cfgattr), 'service[all]'))",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && to_string(logid) == '0100044547' && to_string(cfgpath) == 'firewall.policy' && (to_string(action) == 'Add' || to_string(action) == 'Edit') && (contains(to_string(cfgattr), 'srcaddr[all]') || contains(to_string(cfgattr), 'dstaddr[all]') || contains(to_string(cfgattr), 'service[all]'))",
     "severity": "high",
     "type": "syslog",
     "reference": "https://outline.cybersift.io/s/372d1d20-b7e0-40bb-a102-5f7e1fad0dcc"
-  }
+  },
+  {
+     "title": "FortiGate Administrator Login from Known Threat",
+     "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && to_string(action)=='login') && to_string(\"cybersift.threat_info\".knownThreat)=='true'",
+     "severity": "high",
+     "type": "syslog",
+     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/fortigate-administrator-login-from-known-threat-fOK2uxQowr"
+  },
 ]
