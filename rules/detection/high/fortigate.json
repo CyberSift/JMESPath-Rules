@@ -43,9 +43,9 @@
   },
   {
      "title": "FortiGate Administrator Login from Known Threat",
-     "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && to_string(action)=='login') && to_string(\"cybersift.threat_info\".knownThreat)=='true'",
+     "expression": "(\"cybersift.parser.vendor\" == 'Fortigate' && to_string(action)=='login') && to_string(\"cybersift.threat_info\".knownThreat)=='true'",
      "severity": "high",
      "type": "syslog",
      "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/fortigate-administrator-login-from-known-threat-fOK2uxQowr"
-  },
+  }
 ]
