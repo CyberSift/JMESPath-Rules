@@ -1980,13 +1980,18 @@
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Netscaler_ADC' && cybersift.netscaler.SubCategory == 'CMD_EXECUTED' && (contains(to_string(cybersift.netscaler.Message), 'system user') || contains(to_string(cybersift.netscaler.Message), 'system group') || contains(to_string(cybersift.netscaler.Message), 'system cmdPolicy')) && !(contains(to_string(cybersift.netscaler.Message), 'show system user') || contains(to_string(cybersift.netscaler.Message), 'show system group') || contains(to_string(cybersift.netscaler.Message), 'show system cmdPolicy'))",
+    "expression": "\"cybersift.parser.vendor\" == 'Netscaler_ADC' && cybersift.netscaler.SubCategory == 'CMD_EXECUTED' && (contains(to_string(cybersift.netscaler.Message), 'system user') || contains(to_string(cybersift.netscaler.Message), 'system group') || contains(to_string(cybersift.netscaler.Message), 'system cmdPolicy')) && !(contains(to_string(cybersift.netscaler.Message), 'show system user') || contains(to_string(cybersift.netscaler.Message), 'show system group') || contains(to_string(cybersift.netscaler.Message), 'show system cmdPolicy'))",
     "version": "1.0",
     "path": "rules/detection/high/netscaler.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/netscaler-adc-administrative-user-group-or-command-policy-modified-8vKaN8DFzB",
     "log_source": "syslog",
-    "tuned_at": "2026-10-03T15:46:39+03:00",
+    "tuned_at": "2026-12-14T16:51:54+01:00",
     "history": [
+      {
+        "commit": "e5110bee915f4a9fdae3c92cf5f3932f876f0dde",
+        "date": "2026-12-14T16:51:54+01:00",
+        "message": "Fix expression syntax in netscaler.json rules"
+      },
       {
         "commit": "6174b8df0687947aafdc22d64af1055a34625f26",
         "date": "2026-10-03T15:46:39+03:00",
@@ -2010,13 +2015,18 @@
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.netscaler.SubCategory == 'SSL_HANDSHAKE_FAILURE' && contains(to_string(cybersift.netscaler.Message), 'DTLSv1.0') && contains(to_string(cybersift.netscaler.Message), 'Handshake failure-Internal Error')",
+    "expression": "\"cybersift.parser.vendor\" == 'Netscaler_ADC' && cybersift.netscaler.SubCategory == 'SSL_HANDSHAKE_FAILURE' && contains(to_string(cybersift.netscaler.Message), 'DTLSv1.0') && contains(to_string(cybersift.netscaler.Message), 'Handshake failure-Internal Error')",
     "version": "1.0",
     "path": "rules/detection/high/netscaler.json",
     "reference": "https://outline.cybersift.io/s/32a543cd-f821-4ce6-a9ba-b5ee96e7f75f",
     "log_source": "syslog",
-    "tuned_at": "2026-10-03T15:28:52+03:00",
+    "tuned_at": "2026-12-14T16:51:54+01:00",
     "history": [
+      {
+        "commit": "e5110bee915f4a9fdae3c92cf5f3932f876f0dde",
+        "date": "2026-12-14T16:51:54+01:00",
+        "message": "Fix expression syntax in netscaler.json rules"
+      },
       {
         "commit": "f8c5653a670ad572df9fadad7b30b0d007f2d5f7",
         "date": "2026-10-03T15:28:52+03:00",
