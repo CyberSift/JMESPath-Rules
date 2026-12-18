@@ -1,7 +1,7 @@
 [
   {
     "name": "AWS - KMS Key Scheduled for Deletion",
-    "id": "aws-kms-key-scheduled-for-deletion-7b7441cd",
+    "id": "aws-kms-key-scheduled-for-deletion-aab31527",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -31,7 +31,7 @@
   },
   {
     "name": "AWS - Logging Disabled or Modified",
-    "id": "aws-logging-disabled-or-modified-7a74403a",
+    "id": "aws-logging-disabled-or-modified-a9b31394",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -56,7 +56,7 @@
   },
   {
     "name": "AWS - Sensitive Management Port Exposed to Internet in Security Group",
-    "id": "aws-sensitive-management-port-exposed-to-internet-in-security-group-79743ea7",
+    "id": "aws-sensitive-management-port-exposed-to-internet-in-security-group-acb3184d",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -86,7 +86,7 @@
   },
   {
     "name": "AWS - Root Password Recovery Requested",
-    "id": "aws-root-password-recovery-requested-78743d14",
+    "id": "aws-root-password-recovery-requested-abb316ba",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -111,7 +111,7 @@
   },
   {
     "name": "AWS - EC2 Instance Connect SSH Public Key Uploaded",
-    "id": "aws-ec2-instance-connect-ssh-public-key-uploaded-77743b81",
+    "id": "aws-ec2-instance-connect-ssh-public-key-uploaded-a6b30edb",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -136,7 +136,7 @@
   },
   {
     "name": "AWS - CloudWatch Alarm Deletion",
-    "id": "aws-cloudwatch-alarm-deletion-767439ee",
+    "id": "aws-cloudwatch-alarm-deletion-a5b30d48",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -161,7 +161,7 @@
   },
   {
     "name": "Entra ID Global Administrator Role Assigned",
-    "id": "entra-id-global-administrator-role-assigned-33e9d1ba",
+    "id": "entra-id-global-administrator-role-assigned-8ab85888",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -186,7 +186,7 @@
   },
   {
     "name": "Entra ID Global Administrator Role Assigned (PIM User)",
-    "id": "entra-id-global-administrator-role-assigned-pim-user-34e9d34d",
+    "id": "entra-id-global-administrator-role-assigned-pim-user-8bb85a1b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -211,7 +211,7 @@
   },
   {
     "name": "Entra ID Outlook Non-Edge Browser Sign-In",
-    "id": "entra-id-outlook-non-edge-browser-sign-in-31e9ce94",
+    "id": "entra-id-outlook-non-edge-browser-sign-in-8cb85bae",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -236,7 +236,7 @@
   },
   {
     "name": "Entra ID Kali365 Default User-Agent Detected",
-    "id": "entra-id-kali365-default-user-agent-detected-32e9d027",
+    "id": "entra-id-kali365-default-user-agent-detected-8db85d41",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -266,7 +266,7 @@
   },
   {
     "name": "Entra ID High Risk Sign-in",
-    "id": "entra-id-high-risk-sign-in-2fe9cb6e",
+    "id": "entra-id-high-risk-sign-in-8eb85ed4",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -301,7 +301,7 @@
   },
   {
     "name": "Entra ID Domain Federation Configuration Change",
-    "id": "entra-id-domain-federation-configuration-change-30e9cd01",
+    "id": "entra-id-domain-federation-configuration-change-8fb86067",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -326,7 +326,7 @@
   },
   {
     "name": "AI Attack Tool User Agent in Entra ID",
-    "id": "ai-attack-tool-user-agent-in-entra-id-2de9c848",
+    "id": "ai-attack-tool-user-agent-in-entra-id-90b861fa",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -351,7 +351,7 @@
   },
   {
     "name": "Checkpoint - Log Exporter/SIEM Configuration Modified or Deleted",
-    "id": "checkpoint-log-exporter-siem-configuration-modified-or-deleted-e7f5d8b0",
+    "id": "checkpoint-log-exporter-siem-configuration-modified-or-deleted-f018d24a",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -371,7 +371,7 @@
   },
   {
     "name": "Cloudflare - Login from Known Threat",
-    "id": "cloudflare-login-from-known-threat-416cb1bf",
+    "id": "cloudflare-login-from-known-threat-d45354e5",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -421,7 +421,7 @@
   },
   {
     "name": "Cloudflare - Sensitive MX or NS DNS Record Modification",
-    "id": "cloudflare-sensitive-mx-or-ns-dns-record-modification-406cb02c",
+    "id": "cloudflare-sensitive-mx-or-ns-dns-record-modification-d3535352",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -446,7 +446,7 @@
   },
   {
     "name": "Cloudflare - API Token Created (Read All Resources)",
-    "id": "cloudflare-api-token-created-read-all-resources-436cb4e5",
+    "id": "cloudflare-api-token-created-read-all-resources-d25351bf",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -486,7 +486,7 @@
   },
   {
     "name": "CyberArk - Built-In Privileged User Logon",
-    "id": "cyberark-built-in-privileged-user-logon-750ddfd3",
+    "id": "cyberark-built-in-privileged-user-logon-026ab435",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -506,7 +506,7 @@
   },
   {
     "name": "DUO - Successful User Bypass Following Novel Access IP Assessment",
-    "id": "duo-successful-user-bypass-following-novel-access-ip-assessment-7b10a552",
+    "id": "duo-successful-user-bypass-following-novel-access-ip-assessment-34a21900",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -526,17 +526,22 @@
   },
   {
     "name": "FortiGate Firewall Policy Creation from External Source IP",
-    "id": "fortigate-firewall-policy-creation-from-external-source-ip-a1f5f11b",
+    "id": "fortigate-firewall-policy-creation-from-external-source-ip-f829c90d",
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && subtype == 'system' && action == 'Add' && contains(to_string(msg), 'firewall.policy') && to_string(UiSourceInternal) == 'false'",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && subtype == 'system' && action == 'Add' && contains(to_string(msg), 'firewall.policy') && to_string(UiSourceInternal) == 'false'",
     "version": "1.0",
     "path": "rules/detection/high/fortigate.json",
     "reference": "https://outline.cybersift.io/s/697eaccc-2460-4c0e-9c3d-bc3c094b083e",
     "log_source": "syslog",
-    "tuned_at": "2026-07-31T08:53:41+02:00",
+    "tuned_at": "2026-12-14T15:05:12+01:00",
     "history": [
+      {
+        "commit": "a9046ecc061c1b1b1c3e0a183a05509d9f0f39b6",
+        "date": "2026-12-14T15:05:12+01:00",
+        "message": "Update FortiGate detection expressions for consistency"
+      },
       {
         "commit": "43c100133e2c807fa10524d0a2a01400f8eba367",
         "date": "2026-07-31T08:53:41+02:00",
@@ -546,17 +551,22 @@
   },
   {
     "name": "FortiGate SSL VPN Settings Modified",
-    "id": "fortigate-ssl-vpn-settings-modified-a0f5ef88",
+    "id": "fortigate-ssl-vpn-settings-modified-f729c77a",
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && subtype == 'system' && action == 'Edit' && contains(to_string(msg), 'vpn.ssl.settings')",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && subtype == 'system' && action == 'Edit' && contains(to_string(msg), 'vpn.ssl.settings')",
     "version": "1.0",
     "path": "rules/detection/high/fortigate.json",
     "reference": "https://outline.cybersift.io/s/0d7bdae2-e8f3-44c3-b58a-8b1171afdb1d",
     "log_source": "syslog",
-    "tuned_at": "2026-07-31T08:53:41+02:00",
+    "tuned_at": "2026-12-14T15:05:12+01:00",
     "history": [
+      {
+        "commit": "a9046ecc061c1b1b1c3e0a183a05509d9f0f39b6",
+        "date": "2026-12-14T15:05:12+01:00",
+        "message": "Update FortiGate detection expressions for consistency"
+      },
       {
         "commit": "43c100133e2c807fa10524d0a2a01400f8eba367",
         "date": "2026-07-31T08:53:41+02:00",
@@ -566,17 +576,22 @@
   },
   {
     "name": "FortiGate Admin Account Creation",
-    "id": "fortigate-admin-account-creation-a3f5f441",
+    "id": "fortigate-admin-account-creation-f629c5e7",
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && type == 'event' && subtype == 'system' && contains(to_string(msg), 'Add system.admin')",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && type == 'event' && subtype == 'system' && contains(to_string(msg), 'Add system.admin')",
     "version": "1.0",
     "path": "rules/detection/high/fortigate.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/fortigate-admin-account-creation-HKgA4EUie7",
     "log_source": "syslog",
-    "tuned_at": "2026-09-09T13:20:36+02:00",
+    "tuned_at": "2026-12-14T15:05:12+01:00",
     "history": [
+      {
+        "commit": "a9046ecc061c1b1b1c3e0a183a05509d9f0f39b6",
+        "date": "2026-12-14T15:05:12+01:00",
+        "message": "Update FortiGate detection expressions for consistency"
+      },
       {
         "commit": "2c5ad44cb9f3f14cf69e111f6ee1f662e7eb5d14",
         "date": "2026-09-09T13:20:36+02:00",
@@ -591,17 +606,22 @@
   },
   {
     "name": "FortiGate Suspicious SSO or Config Download",
-    "id": "fortigate-suspicious-sso-or-config-download-a2f5f2ae",
+    "id": "fortigate-suspicious-sso-or-config-download-f529c454",
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && type == 'event' && subtype == 'system' && (contains(to_string(msg), 'sso') || contains(to_string(msg), 'downloaded'))",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && type == 'event' && subtype == 'system' && (contains(to_string(msg), 'sso') || contains(to_string(msg), 'downloaded'))",
     "version": "1.0",
     "path": "rules/detection/high/fortigate.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/fortigate-suspicious-sso-or-config-download-XGRKn7Lm2n",
     "log_source": "syslog",
-    "tuned_at": "2026-09-22T16:59:32+03:00",
+    "tuned_at": "2026-12-14T15:05:12+01:00",
     "history": [
+      {
+        "commit": "a9046ecc061c1b1b1c3e0a183a05509d9f0f39b6",
+        "date": "2026-12-14T15:05:12+01:00",
+        "message": "Update FortiGate detection expressions for consistency"
+      },
       {
         "commit": "f45a4e83dd53a3d0facb39980d1d1c84d038eaa9",
         "date": "2026-09-22T16:59:32+03:00",
@@ -621,17 +641,22 @@
   },
   {
     "name": "FortiGate Suspicious External CAPWAP Access",
-    "id": "fortigate-suspicious-external-capwap-access-a5f5f767",
+    "id": "fortigate-suspicious-external-capwap-access-f429c2c1",
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && contains(['5246', '5247', '5248', '5249'], to_string(DestinationPort)) && to_string(isInternalFlow) == 'false' && action != 'deny'",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && contains(['5246', '5247', '5248', '5249'], to_string(DestinationPort)) && to_string(isInternalFlow) == 'false' && action != 'deny'",
     "version": "1.0",
     "path": "rules/detection/high/fortigate.json",
     "reference": "https://outline.cybersift.io/s/fbfd8f1a-25c4-4d74-8c7d-9139b27aef49",
     "log_source": "syslog",
-    "tuned_at": "2026-09-25T19:51:50+03:00",
+    "tuned_at": "2026-12-14T15:05:12+01:00",
     "history": [
+      {
+        "commit": "a9046ecc061c1b1b1c3e0a183a05509d9f0f39b6",
+        "date": "2026-12-14T15:05:12+01:00",
+        "message": "Update FortiGate detection expressions for consistency"
+      },
       {
         "commit": "6d7ab10d64212b27269ebfe6d4f9eac60ddda7dd",
         "date": "2026-09-25T19:51:50+03:00",
@@ -646,17 +671,22 @@
   },
   {
     "name": "FortiGate Overly Permissive Firewall Policy Created",
-    "id": "fortigate-overly-permissive-firewall-policy-created-a4f5f5d4",
+    "id": "fortigate-overly-permissive-firewall-policy-created-f329c12e",
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Fortigate' && to_string(logid) == '0100044547' && to_string(cfgpath) == 'firewall.policy' && (to_string(action) == 'Add' || to_string(action) == 'Edit') && (contains(to_string(cfgattr), 'srcaddr[all]') || contains(to_string(cfgattr), 'dstaddr[all]') || contains(to_string(cfgattr), 'service[all]'))",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && to_string(logid) == '0100044547' && to_string(cfgpath) == 'firewall.policy' && (to_string(action) == 'Add' || to_string(action) == 'Edit') && (contains(to_string(cfgattr), 'srcaddr[all]') || contains(to_string(cfgattr), 'dstaddr[all]') || contains(to_string(cfgattr), 'service[all]'))",
     "version": "1.0",
     "path": "rules/detection/high/fortigate.json",
     "reference": "https://outline.cybersift.io/s/372d1d20-b7e0-40bb-a102-5f7e1fad0dcc",
     "log_source": "syslog",
-    "tuned_at": "2026-09-25T19:59:29+03:00",
+    "tuned_at": "2026-12-14T15:05:12+01:00",
     "history": [
+      {
+        "commit": "a9046ecc061c1b1b1c3e0a183a05509d9f0f39b6",
+        "date": "2026-12-14T15:05:12+01:00",
+        "message": "Update FortiGate detection expressions for consistency"
+      },
       {
         "commit": "60a395aee5f76ba85313654770beaf7cd2d546da",
         "date": "2026-09-25T19:59:29+03:00",
@@ -675,8 +705,38 @@
     ]
   },
   {
-    "name": "Potentially Unauthorized Gmail Route / Message Security Rule Change",
-    "id": "potentially-unauthorized-gmail-route-message-security-rule-change-2162302d",
+    "name": "FortiGate Administrator Login from Known Threat",
+    "id": "fortigate-administrator-login-from-known-threat-f229bf9b",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "(\"cybersift.parser.vendor\" == 'Fortigate' && to_string(action)=='login') && to_string(\"cybersift.threat_info\".knownThreat)=='true'",
+    "version": "1.0",
+    "path": "rules/detection/high/fortigate.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/fortigate-administrator-login-from-known-threat-fOK2uxQowr",
+    "log_source": "syslog",
+    "tuned_at": "2026-12-14T15:07:26+01:00",
+    "history": [
+      {
+        "commit": "1cb41fea14a73ff994a802f08513d9505a8f6fb5",
+        "date": "2026-12-14T15:07:26+01:00",
+        "message": "Fix expression syntax in FortiGate JSON rule"
+      },
+      {
+        "commit": "a9046ecc061c1b1b1c3e0a183a05509d9f0f39b6",
+        "date": "2026-12-14T15:05:12+01:00",
+        "message": "Update FortiGate detection expressions for consistency"
+      },
+      {
+        "commit": "43c100133e2c807fa10524d0a2a01400f8eba367",
+        "date": "2026-07-31T08:53:41+02:00",
+        "message": "Update and rename FortiGate to fortigate.json"
+      }
+    ]
+  },
+  {
+    "name": "Google Workspace Potentially Unauthorized Gmail Route / Message Security Rule Change",
+    "id": "google-workspace-potentially-unauthorized-gmail-route-message-security-rule-change-2b07399f",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -685,8 +745,13 @@
     "path": "rules/detection/high/google_workspace.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/potentially-unauthorized-gmail-route-message-security-rule-change-5bWrY9ikGH",
     "log_source": "google_workspace",
-    "tuned_at": "2026-05-14T15:57:51+03:00",
+    "tuned_at": "2026-12-11T10:19:33+01:00",
     "history": [
+      {
+        "commit": "85a30c89997a6be734205fd1ab104ddfd7d02c52",
+        "date": "2026-12-11T10:19:33+01:00",
+        "message": "Update google_workspace.json"
+      },
       {
         "commit": "9d36e03dabdd414f94f8360ef12bf697450955ba",
         "date": "2026-05-14T15:57:51+03:00",
@@ -706,7 +771,7 @@
   },
   {
     "name": "Google Workspace Admin Role Assigned to a User",
-    "id": "google-workspace-admin-role-assigned-to-a-user-20622e9a",
+    "id": "google-workspace-admin-role-assigned-to-a-user-2a07380c",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -731,7 +796,7 @@
   },
   {
     "name": "Google Workspace Drive Encryption Key(s) Accessed from Anonymous User",
-    "id": "google-workspace-drive-encryption-key-s-accessed-from-anonymous-user-1f622d07",
+    "id": "google-workspace-drive-encryption-key-s-accessed-from-anonymous-user-2d073cc5",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -756,7 +821,7 @@
   },
   {
     "name": "Google Workspace Activity from Tor IP Address",
-    "id": "google-workspace-activity-from-tor-ip-address-1e622b74",
+    "id": "google-workspace-activity-from-tor-ip-address-2c073b32",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -801,7 +866,7 @@
   },
   {
     "name": "Google Workspace Known Threat User Login Attempt",
-    "id": "google-workspace-known-threat-user-login-attempt-1d6229e1",
+    "id": "google-workspace-known-threat-user-login-attempt-27073353",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -810,8 +875,13 @@
     "path": "rules/detection/high/google_workspace.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/google-workspace-known-threat-user-login-attempt-rCNJTQ5M9z",
     "log_source": "google_workspace",
-    "tuned_at": "2026-06-24T09:25:50+02:00",
+    "tuned_at": "2026-12-11T10:19:33+01:00",
     "history": [
+      {
+        "commit": "85a30c89997a6be734205fd1ab104ddfd7d02c52",
+        "date": "2026-12-11T10:19:33+01:00",
+        "message": "Update google_workspace.json"
+      },
       {
         "commit": "1231a0e38d85aac9a0c5a41b305bdad90ae75fc6",
         "date": "2026-06-24T09:25:50+02:00",
@@ -826,6 +896,31 @@
         "commit": "7914a09b5691ff948df24786e33130fd445ac288",
         "date": "2026-05-22T20:45:20+02:00",
         "message": "Update google_workspace.json"
+      }
+    ]
+  },
+  {
+    "name": "Google Workspace Sensitive Email Monitoring and Mail Routing Configuration",
+    "id": "google-workspace-sensitive-email-monitoring-and-mail-routing-configuration-260731c0",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "to_string(event.action)=='CREATE_EMAIL_MONITOR' || to_string(event.action)=='MAIL_ROUTING_DESTINATION_ADDED'",
+    "version": "1.0",
+    "path": "rules/detection/high/google_workspace.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/google-workspace-sensitive-email-monitoring-and-mail-routing-configuration-RqJmewQXqi",
+    "log_source": "google_workspace",
+    "tuned_at": "2026-12-11T10:24:17+01:00",
+    "history": [
+      {
+        "commit": "52cd898a84cf4c8d7617b9f61fae31b1910b1b27",
+        "date": "2026-12-11T10:24:17+01:00",
+        "message": "Fix logical operator in Google Workspace JSON rules"
+      },
+      {
+        "commit": "85a30c89997a6be734205fd1ab104ddfd7d02c52",
+        "date": "2026-12-11T10:19:33+01:00",
+        "message": "Update google_workspace.json"
       },
       {
         "commit": "d5652c32e38e796678f5072ffc783342c167dc75",
@@ -836,7 +931,7 @@
   },
   {
     "name": "Boot/Kernel Configuration Modified",
-    "id": "boot-kernel-configuration-modified-22e0f958",
+    "id": "boot-kernel-configuration-modified-8e9ccf9e",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -891,7 +986,7 @@
   },
   {
     "name": "Unprivileged AF_ALG Socket Creation",
-    "id": "unprivileged-af-alg-socket-creation-23e0faeb",
+    "id": "unprivileged-af-alg-socket-creation-8f9cd131",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -911,7 +1006,7 @@
   },
   {
     "name": "Splice Syscall",
-    "id": "splice-syscall-24e0fc7e",
+    "id": "splice-syscall-8c9ccc78",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -941,7 +1036,7 @@
   },
   {
     "name": "SSH BatchMode Localhost Authentication Check",
-    "id": "ssh-batchmode-localhost-authentication-check-25e0fe11",
+    "id": "ssh-batchmode-localhost-authentication-check-8d9cce0b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1120,8 +1215,8 @@
     ]
   },
   {
-    "name": "AF_ALG Socket Abuse \u00e2\u20ac\u201c Kernel Exploitation Indicator",
-    "id": "af-alg-socket-abuse-\u00e2-kernel-exploitation-indicator-26e0ffa4",
+    "name": "AF_ALG Socket Abuse \u2013 Kernel Exploitation Indicator",
+    "id": "af-alg-socket-abuse-kernel-exploitation-indicator-929cd5ea",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1341,7 +1436,7 @@
   },
   {
     "name": "Suspicious Grep of Sensitive Linux Configuration Files",
-    "id": "suspicious-grep-of-sensitive-linux-configuration-files-27e10137",
+    "id": "suspicious-grep-of-sensitive-linux-configuration-files-939cd77d",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1386,7 +1481,7 @@
   },
   {
     "name": "Sensitive Pattern Enumeration in Bash History File",
-    "id": "sensitive-pattern-enumeration-in-bash-history-file-28e102ca",
+    "id": "sensitive-pattern-enumeration-in-bash-history-file-909cd2c4",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1416,7 +1511,7 @@
   },
   {
     "name": "Linux Privilege Escalation Enumeration Tool Execution",
-    "id": "linux-privilege-escalation-enumeration-tool-execution-29e1045d",
+    "id": "linux-privilege-escalation-enumeration-tool-execution-919cd457",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1446,7 +1541,7 @@
   },
   {
     "name": "Linux SUID File Enumeration",
-    "id": "linux-suid-file-enumeration-1ae0ecc0",
+    "id": "linux-suid-file-enumeration-869cc306",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1471,7 +1566,7 @@
   },
   {
     "name": "Potential Reverse Shell Interactive TTY Spawned",
-    "id": "potential-reverse-shell-interactive-tty-spawned-1be0ee53",
+    "id": "potential-reverse-shell-interactive-tty-spawned-879cc499",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1496,7 +1591,7 @@
   },
   {
     "name": "Linux - Temporary Web Server Started",
-    "id": "linux-temporary-web-server-started-562ae6c1",
+    "id": "linux-temporary-web-server-started-14dd0493",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1521,7 +1616,7 @@
   },
   {
     "name": "Potential Linux Backdoor User Account Creation",
-    "id": "potential-linux-backdoor-user-account-creation-552ae52e",
+    "id": "potential-linux-backdoor-user-account-creation-13dd0300",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1546,7 +1641,7 @@
   },
   {
     "name": "Potential Linux Credential Dumping via Proc Memory Access",
-    "id": "potential-linux-credential-dumping-via-proc-memory-access-542ae39b",
+    "id": "potential-linux-credential-dumping-via-proc-memory-access-16dd07b9",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1571,7 +1666,7 @@
   },
   {
     "name": "Offline Password Cracking or Hash Preparation Tool Launched",
-    "id": "offline-password-cracking-or-hash-preparation-tool-launched-532ae208",
+    "id": "offline-password-cracking-or-hash-preparation-tool-launched-15dd0626",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1596,7 +1691,7 @@
   },
   {
     "name": "Linux - Ngrok Process Execution",
-    "id": "linux-ngrok-process-execution-5a2aed0d",
+    "id": "linux-ngrok-process-execution-18dd0adf",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1621,7 +1716,7 @@
   },
   {
     "name": "Linux Telegram API Request",
-    "id": "linux-telegram-api-request-592aeb7a",
+    "id": "linux-telegram-api-request-17dd094c",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1646,7 +1741,7 @@
   },
   {
     "name": "Attempt to Clear Kernel Ring Buffer",
-    "id": "attempt-to-clear-kernel-ring-buffer-582ae9e7",
+    "id": "attempt-to-clear-kernel-ring-buffer-1add0e05",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1671,7 +1766,7 @@
   },
   {
     "name": "Potential Disabling of SELinux",
-    "id": "potential-disabling-of-selinux-572ae854",
+    "id": "potential-disabling-of-selinux-19dd0c72",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1696,7 +1791,7 @@
   },
   {
     "name": "Authentication Bypass via User Environment Variable",
-    "id": "authentication-bypass-via-user-environment-variable-4e2ada29",
+    "id": "authentication-bypass-via-user-environment-variable-1cdd112b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1721,7 +1816,7 @@
   },
   {
     "name": "Setcap setuid/setgid Capability Set",
-    "id": "setcap-setuid-setgid-capability-set-4d2ad896",
+    "id": "setcap-setuid-setgid-capability-set-1bdd0f98",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1746,7 +1841,7 @@
   },
   {
     "name": "rc.local/rc.common File Creation",
-    "id": "rc-local-rc-common-file-creation-5c2d2eca",
+    "id": "rc-local-rc-common-file-creation-a2d59558",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1776,7 +1871,7 @@
   },
   {
     "name": "Potential snap-confine Privilege Escalation via CVE-2026-3888",
-    "id": "potential-snap-confine-privilege-escalation-via-cve-2026-3888-5d2d305d",
+    "id": "potential-snap-confine-privilege-escalation-via-cve-2026-3888-a3d596eb",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1801,7 +1896,7 @@
   },
   {
     "name": "Potential Disabling of AppArmor",
-    "id": "potential-disabling-of-apparmor-5a2d2ba4",
+    "id": "potential-disabling-of-apparmor-a4d5987e",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1826,7 +1921,7 @@
   },
   {
     "name": "Defense Evasion via Process Hiding",
-    "id": "defense-evasion-via-process-hiding-5b2d2d37",
+    "id": "defense-evasion-via-process-hiding-a5d59a11",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1851,7 +1946,7 @@
   },
   {
     "name": "Kubectl Secrets Enumeration Across All Namespaces",
-    "id": "kubectl-secrets-enumeration-across-all-namespaces-582d287e",
+    "id": "kubectl-secrets-enumeration-across-all-namespaces-a6d59ba4",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1881,7 +1976,7 @@
   },
   {
     "name": "NetScaler ADC - Administrative User, Group, or Command Policy Modified",
-    "id": "netscaler-adc-administrative-user-group-or-command-policy-modified-70b82e7f",
+    "id": "netscaler-adc-administrative-user-group-or-command-policy-modified-0b9d4249",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1911,7 +2006,7 @@
   },
   {
     "name": "NetScaler - DTLSv1.0 Handshake Failure Exploit Pattern",
-    "id": "netscaler-dtlsv1-0-handshake-failure-exploit-pattern-6fb82cec",
+    "id": "netscaler-dtlsv1-0-handshake-failure-exploit-pattern-0a9d40b6",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1936,7 +2031,7 @@
   },
   {
     "name": "O365 Suspicious Inbox Rule Created or Modified (MarkAsRead)",
-    "id": "o365-suspicious-inbox-rule-created-or-modified-markasread-e40edfef",
+    "id": "o365-suspicious-inbox-rule-created-or-modified-markasread-dc596991",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -1966,7 +2061,7 @@
   },
   {
     "name": "O365 Suspicious Inbox Rule Created or Modified (Suspicious Folder)",
-    "id": "o365-suspicious-inbox-rule-created-or-modified-suspicious-folder-e30ede5c",
+    "id": "o365-suspicious-inbox-rule-created-or-modified-suspicious-folder-db5967fe",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2006,7 +2101,7 @@
   },
   {
     "name": "O365 Mailbox Audit Logging Bypass",
-    "id": "o365-mailbox-audit-logging-bypass-e60ee315",
+    "id": "o365-mailbox-audit-logging-bypass-da59666b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2036,7 +2131,7 @@
   },
   {
     "name": "O365 Exchange Transport Rule Creation",
-    "id": "o365-exchange-transport-rule-creation-e50ee182",
+    "id": "o365-exchange-transport-rule-creation-d95964d8",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2071,7 +2166,7 @@
   },
   {
     "name": "O365 User Login with Suspicious User Agent",
-    "id": "o365-user-login-with-suspicious-user-agent-e00ed9a3",
+    "id": "o365-user-login-with-suspicious-user-agent-e0596fdd",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2116,7 +2211,7 @@
   },
   {
     "name": "Excessive O365 Mailbox Items Accessed",
-    "id": "excessive-o365-mailbox-items-accessed-df0ed810",
+    "id": "excessive-o365-mailbox-items-accessed-df596e4a",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2146,7 +2241,7 @@
   },
   {
     "name": "O365 Sharing Abuse from VPS",
-    "id": "o365-sharing-abuse-from-vps-e20edcc9",
+    "id": "o365-sharing-abuse-from-vps-de596cb7",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2181,7 +2276,7 @@
   },
   {
     "name": "O365 Login to High-Risk Admin Application from VPS",
-    "id": "o365-login-to-high-risk-admin-application-from-vps-e10edb36",
+    "id": "o365-login-to-high-risk-admin-application-from-vps-dd596b24",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2295,8 +2390,8 @@
     ]
   },
   {
-    "name": "Possible Password Leak \u00e2\u20ac\u201c Failed MFA from Non-Standard Browser",
-    "id": "possible-password-leak-\u00e2-failed-mfa-from-non-standard-browser-ec0eec87",
+    "name": "Possible Password Leak \u2013 Failed MFA from Non-Standard Browser",
+    "id": "possible-password-leak-failed-mfa-from-non-standard-browser-d4595cf9",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2471,7 +2566,7 @@
   },
   {
     "name": "Known Threat O365 User Login Attempt",
-    "id": "known-threat-o365-user-login-attempt-eb0eeaf4",
+    "id": "known-threat-o365-user-login-attempt-d3595b66",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2511,7 +2606,7 @@
   },
   {
     "name": "Suspicious login from BAV2ROPC User Agent",
-    "id": "suspicious-login-from-bav2ropc-user-agent-dc682404",
+    "id": "suspicious-login-from-bav2ropc-user-agent-1bbe694a",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2541,7 +2636,7 @@
   },
   {
     "name": "O365 Activity from Tor IP Address",
-    "id": "o365-activity-from-tor-ip-address-dd682597",
+    "id": "o365-activity-from-tor-ip-address-1cbe6add",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2576,7 +2671,7 @@
   },
   {
     "name": "Sensitive eDiscovery admin action detected",
-    "id": "sensitive-ediscovery-admin-action-detected-de68272a",
+    "id": "sensitive-ediscovery-admin-action-detected-19be6624",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2606,7 +2701,7 @@
   },
   {
     "name": "Suspicious Outlook Mobile Silent Authentication (CMSI)",
-    "id": "suspicious-outlook-mobile-silent-authentication-cmsi-df6828bd",
+    "id": "suspicious-outlook-mobile-silent-authentication-cmsi-1abe67b7",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2636,7 +2731,7 @@
   },
   {
     "name": "O365 External Partner Added/Modified to Tenant",
-    "id": "o365-external-partner-added-modified-to-tenant-d8681db8",
+    "id": "o365-external-partner-added-modified-to-tenant-17be62fe",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2666,7 +2761,7 @@
   },
   {
     "name": "O365 Suspicious Email Sending Pattern",
-    "id": "o365-suspicious-email-sending-pattern-d9681f4b",
+    "id": "o365-suspicious-email-sending-pattern-18be6491",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2696,7 +2791,7 @@
   },
   {
     "name": "O365 Potentially Malicious URL Click Detected",
-    "id": "o365-potentially-malicious-url-click-detected-da6820de",
+    "id": "o365-potentially-malicious-url-click-detected-15be5fd8",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2745,8 +2840,8 @@
     ]
   },
   {
-    "name": "O365 Suspicious ApplicationId \u00e2\u20ac\u201c Microsoft Login Impersonation",
-    "id": "o365-suspicious-applicationid-\u00e2-microsoft-login-impersonation-db682271",
+    "name": "O365 Suspicious ApplicationId \u2013 Microsoft Login Impersonation",
+    "id": "o365-suspicious-applicationid-microsoft-login-impersonation-16be616b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2921,7 +3016,7 @@
   },
   {
     "name": "AI Attack Tool User Agent in Office 365 Activity",
-    "id": "ai-attack-tool-user-agent-in-office-365-activity-d468176c",
+    "id": "ai-attack-tool-user-agent-in-office-365-activity-13be5cb2",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2956,7 +3051,7 @@
   },
   {
     "name": "SONICWALL - Successful VPN Authentication",
-    "id": "sonicwall-successful-vpn-authentication-077f08ae",
+    "id": "sonicwall-successful-vpn-authentication-9fff13cc",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -2981,7 +3076,7 @@
   },
   {
     "name": "SONICWALL - VPN Authentication Attempt From Known Threat IP",
-    "id": "sonicwall-vpn-authentication-attempt-from-known-threat-ip-087f0a41",
+    "id": "sonicwall-vpn-authentication-attempt-from-known-threat-ip-a0ff155f",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3011,7 +3106,7 @@
   },
   {
     "name": "SONICWALL - Appliance Firmware Upgrade",
-    "id": "sonicwall-appliance-firmware-upgrade-057f0588",
+    "id": "sonicwall-appliance-firmware-upgrade-a1ff16f2",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3036,7 +3131,7 @@
   },
   {
     "name": "SSH to or from known threat public IP",
-    "id": "ssh-to-or-from-known-threat-public-ip-8da52285",
+    "id": "ssh-to-or-from-known-threat-public-ip-28bd6f03",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3081,7 +3176,7 @@
   },
   {
     "name": "RDP to or from known threat public IP",
-    "id": "rdp-to-or-from-known-threat-public-ip-8ca520f2",
+    "id": "rdp-to-or-from-known-threat-public-ip-27bd6d70",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3111,7 +3206,7 @@
   },
   {
     "name": "SMB to or from known threat public IP",
-    "id": "smb-to-or-from-known-threat-public-ip-8ba51f5f",
+    "id": "smb-to-or-from-known-threat-public-ip-2abd7229",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3151,7 +3246,7 @@
   },
   {
     "name": "WinRM Connections Detection",
-    "id": "winrm-connections-detection-8aa51dcc",
+    "id": "winrm-connections-detection-29bd7096",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3251,7 +3346,7 @@
   },
   {
     "name": "Non-existent wordlist user login",
-    "id": "non-existent-wordlist-user-login-163ddb8d",
+    "id": "non-existent-wordlist-user-login-28018ff3",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3281,7 +3376,7 @@
   },
   {
     "name": "Well known credential dumping tool use",
-    "id": "well-known-credential-dumping-tool-use-153dd9fa",
+    "id": "well-known-credential-dumping-tool-use-27018e60",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3316,7 +3411,7 @@
   },
   {
     "name": "NULL SID Login",
-    "id": "null-sid-login-143dd867",
+    "id": "null-sid-login-2a019319",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3346,7 +3441,7 @@
   },
   {
     "name": "Abnormal Login Source Workstation by High Privilege User",
-    "id": "abnormal-login-source-workstation-by-high-privilege-user-133dd6d4",
+    "id": "abnormal-login-source-workstation-by-high-privilege-user-29019186",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3381,7 +3476,7 @@
   },
   {
     "name": "Administrator Login - direct administrator logins should be disabled",
-    "id": "administrator-login-direct-administrator-logins-should-be-disabled-123dd541",
+    "id": "administrator-login-direct-administrator-logins-should-be-disabled-2c01963f",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3421,7 +3516,7 @@
   },
   {
     "name": "PowerShell Remote Code Execution via Web Clients",
-    "id": "powershell-remote-code-execution-via-web-clients-113dd3ae",
+    "id": "powershell-remote-code-execution-via-web-clients-2b0194ac",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3456,7 +3551,7 @@
   },
   {
     "name": "Suspicious Scheduled Task Creation",
-    "id": "suspicious-scheduled-task-creation-103dd21b",
+    "id": "suspicious-scheduled-task-creation-2e019965",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3511,7 +3606,7 @@
   },
   {
     "name": "Persistence via Run Keys",
-    "id": "persistence-via-run-keys-0f3dd088",
+    "id": "persistence-via-run-keys-2d0197d2",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3546,7 +3641,7 @@
   },
   {
     "name": "Enumeration of Privileged Domain Groups",
-    "id": "enumeration-of-privileged-domain-groups-0e3dcef5",
+    "id": "enumeration-of-privileged-domain-groups-30019c8b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3576,7 +3671,7 @@
   },
   {
     "name": "Windows Defender Bypass via PowerShell",
-    "id": "windows-defender-bypass-via-powershell-0d3dcd62",
+    "id": "windows-defender-bypass-via-powershell-2f019af8",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3611,7 +3706,7 @@
   },
   {
     "name": "Suspicious Execution in User Writable Paths",
-    "id": "suspicious-execution-in-user-writable-paths-3a5dd8fe",
+    "id": "suspicious-execution-in-user-writable-paths-b77307f0",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3666,7 +3761,7 @@
   },
   {
     "name": "Resource-Based Constrained Delegation Abuse",
-    "id": "resource-based-constrained-delegation-abuse-3b5dda91",
+    "id": "resource-based-constrained-delegation-abuse-b8730983",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3696,7 +3791,7 @@
   },
   {
     "name": "Unusual Kerberos TicketOptions",
-    "id": "unusual-kerberos-ticketoptions-385dd5d8",
+    "id": "unusual-kerberos-ticketoptions-b9730b16",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3736,7 +3831,7 @@
   },
   {
     "name": "SAM Privilege Usage",
-    "id": "sam-privilege-usage-395dd76b",
+    "id": "sam-privilege-usage-ba730ca9",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3771,7 +3866,7 @@
   },
   {
     "name": "Odbcconf Abuse for DLL or RSP Execution",
-    "id": "odbcconf-abuse-for-dll-or-rsp-execution-3e5ddf4a",
+    "id": "odbcconf-abuse-for-dll-or-rsp-execution-bb730e3c",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3801,7 +3896,7 @@
   },
   {
     "name": "userCertificate Modifications by SYSTEM",
-    "id": "usercertificate-modifications-by-system-3f5de0dd",
+    "id": "usercertificate-modifications-by-system-bc730fcf",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3831,7 +3926,7 @@
   },
   {
     "name": "Kerberos TGS Request RC4 Encryption",
-    "id": "kerberos-tgs-request-rc4-encryption-3c5ddc24",
+    "id": "kerberos-tgs-request-rc4-encryption-bd731162",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3861,7 +3956,7 @@
   },
   {
     "name": "Potential Kerberos Delegation or Coerced Authentication Detected",
-    "id": "potential-kerberos-delegation-or-coerced-authentication-detected-3d5dddb7",
+    "id": "potential-kerberos-delegation-or-coerced-authentication-detected-be7312f5",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3901,7 +3996,7 @@
   },
   {
     "name": "User Account Created with Password Not Required",
-    "id": "user-account-created-with-password-not-required-325dcc66",
+    "id": "user-account-created-with-password-not-required-bf731488",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3931,7 +4026,7 @@
   },
   {
     "name": "Web Service Spawns Shell, LOLBin or Discovery Tool",
-    "id": "web-service-spawns-shell-lolbin-or-discovery-tool-335dcdf9",
+    "id": "web-service-spawns-shell-lolbin-or-discovery-tool-c073161b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -3976,7 +4071,7 @@
   },
   {
     "name": "Kerberos Constrained Delegation Configured",
-    "id": "kerberos-constrained-delegation-configured-345b90f5",
+    "id": "kerberos-constrained-delegation-configured-497aa98b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4016,7 +4111,7 @@
   },
   {
     "name": "C$ Share Access by Administrator Account",
-    "id": "c-share-access-by-administrator-account-335b8f62",
+    "id": "c-share-access-by-administrator-account-487aa7f8",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4051,7 +4146,7 @@
   },
   {
     "name": "Access to Administrative Script Shares",
-    "id": "access-to-administrative-script-shares-325b8dcf",
+    "id": "access-to-administrative-script-shares-4b7aacb1",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4081,7 +4176,7 @@
   },
   {
     "name": "Unusual RPC Access to Sensitive Shares via SMB",
-    "id": "unusual-rpc-access-to-sensitive-shares-via-smb-315b8c3c",
+    "id": "unusual-rpc-access-to-sensitive-shares-via-smb-4a7aab1e",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4111,7 +4206,7 @@
   },
   {
     "name": "PowerShell Suspicious Download and Extraction",
-    "id": "powershell-suspicious-download-and-extraction-305b8aa9",
+    "id": "powershell-suspicious-download-and-extraction-4d7aafd7",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4146,7 +4241,7 @@
   },
   {
     "name": "AutoIt3 Execution",
-    "id": "autoit3-execution-2f5b8916",
+    "id": "autoit3-execution-4c7aae44",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4176,7 +4271,7 @@
   },
   {
     "name": "Windows Security Audit Policy Tampering",
-    "id": "windows-security-audit-policy-tampering-2e5b8783",
+    "id": "windows-security-audit-policy-tampering-4f7ab2fd",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4206,7 +4301,7 @@
   },
   {
     "name": "Service Creation In Users Public Directory",
-    "id": "service-creation-in-users-public-directory-2d5b85f0",
+    "id": "service-creation-in-users-public-directory-4e7ab16a",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4236,7 +4331,7 @@
   },
   {
     "name": "Suspicious Screenshots captures via PowerShell script",
-    "id": "suspicious-screenshots-captures-via-powershell-script-3c5b9d8d",
+    "id": "suspicious-screenshots-captures-via-powershell-script-417a9cf3",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4271,7 +4366,7 @@
   },
   {
     "name": "Suspicious Access to Confidential AD Attributes",
-    "id": "suspicious-access-to-confidential-ad-attributes-3b5b9bfa",
+    "id": "suspicious-access-to-confidential-ad-attributes-407a9b60",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4316,7 +4411,7 @@
   },
   {
     "name": "Persistence via Startup folder",
-    "id": "persistence-via-startup-folder-2e5948ec",
+    "id": "persistence-via-startup-folder-43786182",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4356,7 +4451,7 @@
   },
   {
     "name": "PsExec Remote Service Execution",
-    "id": "psexec-remote-service-execution-2f594a7f",
+    "id": "psexec-remote-service-execution-44786315",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4396,7 +4491,7 @@
   },
   {
     "name": "NotepadPP GUP Suspicious ChildProcesses",
-    "id": "notepadpp-gup-suspicious-childprocesses-30594c12",
+    "id": "notepadpp-gup-suspicious-childprocesses-41785e5c",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4436,7 +4531,7 @@
   },
   {
     "name": "DPAPI Domain Backup Key Extraction",
-    "id": "dpapi-domain-backup-key-extraction-31594da5",
+    "id": "dpapi-domain-backup-key-extraction-42785fef",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4466,7 +4561,7 @@
   },
   {
     "name": "NewCredentials Logon Using Secondary Logon",
-    "id": "newcredentials-logon-using-secondary-logon-2a5942a0",
+    "id": "newcredentials-logon-using-secondary-logon-3f785b36",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4496,7 +4591,7 @@
   },
   {
     "name": "Windows Process Execution with Double File Extension",
-    "id": "windows-process-execution-with-double-file-extension-2b594433",
+    "id": "windows-process-execution-with-double-file-extension-40785cc9",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4526,7 +4621,7 @@
   },
   {
     "name": "Potential Defense Evasion: Audit Log Cleared",
-    "id": "potential-defense-evasion-audit-log-cleared-2c5945c6",
+    "id": "potential-defense-evasion-audit-log-cleared-3d785810",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4576,7 +4671,7 @@
   },
   {
     "name": "Svchost Masquerading",
-    "id": "svchost-masquerading-2d594759",
+    "id": "svchost-masquerading-3e7859a3",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4606,7 +4701,7 @@
   },
   {
     "name": "Remote Execution via WinRM",
-    "id": "remote-execution-via-winrm-36595584",
+    "id": "remote-execution-via-winrm-4b786e1a",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4641,7 +4736,7 @@
   },
   {
     "name": "Directory Services Restore Mode (DSRM) - Password Update Attempt",
-    "id": "directory-services-restore-mode-dsrm-password-update-attempt-37595717",
+    "id": "directory-services-restore-mode-dsrm-password-update-attempt-4c786fad",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4676,7 +4771,7 @@
   },
   {
     "name": "Suspicious Run Dialog Execution",
-    "id": "suspicious-run-dialog-execution-285700e3",
+    "id": "suspicious-run-dialog-execution-557f399d",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4706,7 +4801,7 @@
   },
   {
     "name": "Suspicious RMM Execution",
-    "id": "suspicious-rmm-execution-2756ff50",
+    "id": "suspicious-rmm-execution-547f380a",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4736,7 +4831,7 @@
   },
   {
     "name": "Privileged Group Membership Addition",
-    "id": "privileged-group-membership-addition-2a570409",
+    "id": "privileged-group-membership-addition-537f3677",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4766,7 +4861,7 @@
   },
   {
     "name": "Admin Group Membership Removal - Possible Evasion",
-    "id": "admin-group-membership-removal-possible-evasion-29570276",
+    "id": "admin-group-membership-removal-possible-evasion-527f34e4",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4796,7 +4891,7 @@
   },
   {
     "name": "Suspicious VBS wscript",
-    "id": "suspicious-vbs-wscript-2c57072f",
+    "id": "suspicious-vbs-wscript-517f3351",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4831,7 +4926,7 @@
   },
   {
     "name": "Suspicious curl File Drop",
-    "id": "suspicious-curl-file-drop-2b57059c",
+    "id": "suspicious-curl-file-drop-507f31be",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -4840,8 +4935,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/suspicious-curl-file-drop-nwLumjTy7a",
     "log_source": "windows",
-    "tuned_at": "2026-12-10T16:08:57+02:00",
+    "tuned_at": "2026-12-14T01:50:54+02:00",
     "history": [
+      {
+        "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
+        "date": "2026-12-14T01:50:54+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "c31a05e0ba4e2337dbaa794ae849170b6c9bc2a2",
         "date": "2026-12-10T16:08:57+02:00",
@@ -5200,8 +5300,8 @@
     ]
   },
   {
-    "name": "Credential File and AppPath Access \u00e2\u20ac\u201c Potential Amadey Cred Stealer",
-    "id": "credential-file-and-apppath-access-\u00e2-potential-amadey-cred-stealer-2e570a55",
+    "name": "Credential File and AppPath Access \u2013 Potential Amadey Cred Stealer",
+    "id": "credential-file-and-apppath-access-potential-amadey-cred-stealer-4f7f302b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -5210,8 +5310,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/credential-file-and-apppath-access-potential-amadey-cred-stealer-xAbTYdLyhG",
     "log_source": "windows",
-    "tuned_at": "2026-12-10T16:08:57+02:00",
+    "tuned_at": "2026-12-14T01:50:54+02:00",
     "history": [
+      {
+        "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
+        "date": "2026-12-14T01:50:54+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "c31a05e0ba4e2337dbaa794ae849170b6c9bc2a2",
         "date": "2026-12-10T16:08:57+02:00",
@@ -6051,7 +6156,7 @@
   },
   {
     "name": "Suspicious Defender Configuration Change via System Settings UI Flow",
-    "id": "suspicious-defender-configuration-change-via-system-settings-ui-flow-2d5708c2",
+    "id": "suspicious-defender-configuration-change-via-system-settings-ui-flow-4e7f2e98",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6076,7 +6181,7 @@
   },
   {
     "name": "Potential DCSync Attack - Non-DC Account Using Replication Rights",
-    "id": "potential-dcsync-attack-non-dc-account-using-replication-rights-30570d7b",
+    "id": "potential-dcsync-attack-non-dc-account-using-replication-rights-4d7f2d05",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6106,7 +6211,7 @@
   },
   {
     "name": "Windows MSHTA Remote HTTP Execution",
-    "id": "windows-mshta-remote-http-execution-2f570be8",
+    "id": "windows-mshta-remote-http-execution-4c7f2b72",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6131,7 +6236,7 @@
   },
   {
     "name": "PowerShell Encoded Command Execution",
-    "id": "powershell-encoded-command-execution-c25421ba",
+    "id": "powershell-encoded-command-execution-4f7cf194",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6156,7 +6261,7 @@
   },
   {
     "name": "Boot Recovery Configuration Modified",
-    "id": "boot-recovery-configuration-modified-c354234d",
+    "id": "boot-recovery-configuration-modified-507cf327",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6181,7 +6286,7 @@
   },
   {
     "name": "Deletion of Forensic Artifacts",
-    "id": "deletion-of-forensic-artifacts-c0541e94",
+    "id": "deletion-of-forensic-artifacts-517cf4ba",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6211,7 +6316,7 @@
   },
   {
     "name": "Volume Shadow Copy and Backup Deletion",
-    "id": "volume-shadow-copy-and-backup-deletion-c1542027",
+    "id": "volume-shadow-copy-and-backup-deletion-527cf64d",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6246,7 +6351,7 @@
   },
   {
     "name": "UAC Bypass Attempt via Fodhelper Registry Hijack",
-    "id": "uac-bypass-attempt-via-fodhelper-registry-hijack-be541b6e",
+    "id": "uac-bypass-attempt-via-fodhelper-registry-hijack-4b7ceb48",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6276,7 +6381,7 @@
   },
   {
     "name": "Microsoft Defender Protection Disabled",
-    "id": "microsoft-defender-protection-disabled-bf541d01",
+    "id": "microsoft-defender-protection-disabled-4c7cecdb",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6306,7 +6411,7 @@
   },
   {
     "name": "Command and Scripting Interpreter via Windows Scripts",
-    "id": "command-and-scripting-interpreter-via-windows-scripts-bc541848",
+    "id": "command-and-scripting-interpreter-via-windows-scripts-4d7cee6e",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6331,7 +6436,7 @@
   },
   {
     "name": "PowerShell Registry Run Key Persistence",
-    "id": "powershell-registry-run-key-persistence-bd5419db",
+    "id": "powershell-registry-run-key-persistence-4e7cf001",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6356,7 +6461,7 @@
   },
   {
     "name": "Registry Run Key Persistence With Suspicious Execution Payload",
-    "id": "registry-run-key-persistence-with-suspicious-execution-payload-ba541522",
+    "id": "registry-run-key-persistence-with-suspicious-execution-payload-477ce4fc",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6386,7 +6491,7 @@
   },
   {
     "name": "BITS File Download via PowerShell or Bitsadmin",
-    "id": "bits-file-download-via-powershell-or-bitsadmin-bb5416b5",
+    "id": "bits-file-download-via-powershell-or-bitsadmin-487ce68f",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6411,7 +6516,7 @@
   },
   {
     "name": "Suspicious ngrok Tunnel and Remote Access Activity",
-    "id": "suspicious-ngrok-tunnel-and-remote-access-activity-bc51d9b1",
+    "id": "suspicious-ngrok-tunnel-and-remote-access-activity-c18460cf",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6436,7 +6541,7 @@
   },
   {
     "name": "Windows Startup Folder Script File Creation",
-    "id": "windows-startup-folder-script-file-creation-bb51d81e",
+    "id": "windows-startup-folder-script-file-creation-c0845f3c",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6461,7 +6566,7 @@
   },
   {
     "name": "ZIP Archive Download via curl",
-    "id": "zip-archive-download-via-curl-ba51d68b",
+    "id": "zip-archive-download-via-curl-c38463f5",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6491,7 +6596,7 @@
   },
   {
     "name": "Suspicious Command Script Execution via msiexec",
-    "id": "suspicious-command-script-execution-via-msiexec-b951d4f8",
+    "id": "suspicious-command-script-execution-via-msiexec-c2846262",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6516,7 +6621,7 @@
   },
   {
     "name": "Windows Certutil HTTP/HTTPS Download Activity",
-    "id": "windows-certutil-http-https-download-activity-c051dffd",
+    "id": "windows-certutil-http-https-download-activity-bd845a83",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6551,7 +6656,7 @@
   },
   {
     "name": "Pcalua WebDAV Hidden Process Creation",
-    "id": "pcalua-webdav-hidden-process-creation-bf51de6a",
+    "id": "pcalua-webdav-hidden-process-creation-bc8458f0",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6576,7 +6681,7 @@
   },
   {
     "name": "WDigest Credential Exposure via Registry Modification",
-    "id": "wdigest-credential-exposure-via-registry-modification-be51dcd7",
+    "id": "wdigest-credential-exposure-via-registry-modification-bf845da9",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6601,7 +6706,7 @@
   },
   {
     "name": "NTDS.dit Backup via NTDSUtil (IFM)",
-    "id": "ntds-dit-backup-via-ntdsutil-ifm-bd51db44",
+    "id": "ntds-dit-backup-via-ntdsutil-ifm-be845c16",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6626,7 +6731,7 @@
   },
   {
     "name": "Potential Active Directory Replication Account Backdoor",
-    "id": "potential-active-directory-replication-account-backdoor-b451cd19",
+    "id": "potential-active-directory-replication-account-backdoor-c9846d67",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6651,7 +6756,7 @@
   },
   {
     "name": "Windows - Enable RDP via Registry Modification",
-    "id": "windows-enable-rdp-via-registry-modification-b351cb86",
+    "id": "windows-enable-rdp-via-registry-modification-c8846bd4",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6676,7 +6781,7 @@
   },
   {
     "name": "New Delegated Managed Service Account Created",
-    "id": "new-delegated-managed-service-account-created-b64f91a8",
+    "id": "new-delegated-managed-service-account-created-bb8218c6",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6706,7 +6811,7 @@
   },
   {
     "name": "Wireless Credential Dumping using Netsh Command",
-    "id": "wireless-credential-dumping-using-netsh-command-b74f933b",
+    "id": "wireless-credential-dumping-using-netsh-command-bc821a59",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6731,7 +6836,7 @@
   },
   {
     "name": "Suspicious Parent Process Spawning MSBuild",
-    "id": "suspicious-parent-process-spawning-msbuild-b84f94ce",
+    "id": "suspicious-parent-process-spawning-msbuild-b98215a0",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6756,7 +6861,7 @@
   },
   {
     "name": "Suspicious Child Process Spawned by MSBuild",
-    "id": "suspicious-child-process-spawned-by-msbuild-b94f9661",
+    "id": "suspicious-child-process-spawned-by-msbuild-ba821733",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6786,7 +6891,7 @@
   },
   {
     "name": "Suspicious MSBuild Project Execution from User-Writable or Network Paths",
-    "id": "suspicious-msbuild-project-execution-from-user-writable-or-network-paths-ba4f97f4",
+    "id": "suspicious-msbuild-project-execution-from-user-writable-or-network-paths-bf821f12",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6811,7 +6916,7 @@
   },
   {
     "name": "AdminSDHolder Backdoor",
-    "id": "adminsdholder-backdoor-bb4f9987",
+    "id": "adminsdholder-backdoor-c08220a5",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6836,7 +6941,7 @@
   },
   {
     "name": "AdminSDHolder SDProp Exclusion Added",
-    "id": "adminsdholder-sdprop-exclusion-added-bc4f9b1a",
+    "id": "adminsdholder-sdprop-exclusion-added-bd821bec",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6861,7 +6966,7 @@
   },
   {
     "name": "Suspicious Executable or Script Creation in Windows Temp by System Process",
-    "id": "suspicious-executable-or-script-creation-in-windows-temp-by-system-process-bd4f9cad",
+    "id": "suspicious-executable-or-script-creation-in-windows-temp-by-system-process-be821d7f",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6891,7 +6996,7 @@
   },
   {
     "name": "Potential Credential Access via LSASS Memory Dump",
-    "id": "potential-credential-access-via-lsass-memory-dump-ae4f8510",
+    "id": "potential-credential-access-via-lsass-memory-dump-c382255e",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6916,7 +7021,7 @@
   },
   {
     "name": "Volume Shadow Copy Deletion via PowerShell",
-    "id": "volume-shadow-copy-deletion-via-powershell-af4f86a3",
+    "id": "volume-shadow-copy-deletion-via-powershell-c48226f1",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6941,7 +7046,7 @@
   },
   {
     "name": "Command and Scripting Interpreter via Windows Scripts - Extended",
-    "id": "command-and-scripting-interpreter-via-windows-scripts-extended-304c801f",
+    "id": "command-and-scripting-interpreter-via-windows-scripts-extended-4d89ba61",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6966,7 +7071,7 @@
   },
   {
     "name": "Disabling Lsa Protection via Registry Modification",
-    "id": "disabling-lsa-protection-via-registry-modification-2f4c7e8c",
+    "id": "disabling-lsa-protection-via-registry-modification-4c89b8ce",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -6991,7 +7096,7 @@
   },
   {
     "name": "KRBTGT Delegation Backdoor",
-    "id": "krbtgt-delegation-backdoor-324c8345",
+    "id": "krbtgt-delegation-backdoor-4b89b73b",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -7016,7 +7121,7 @@
   },
   {
     "name": "Lateral Movement via Startup Folder",
-    "id": "lateral-movement-via-startup-folder-314c81b2",
+    "id": "lateral-movement-via-startup-folder-4a89b5a8",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -7041,7 +7146,7 @@
   },
   {
     "name": "Creation or Modification of Domain Backup DPAPI private key",
-    "id": "creation-or-modification-of-domain-backup-dpapi-private-key-2c4c79d3",
+    "id": "creation-or-modification-of-domain-backup-dpapi-private-key-5189c0ad",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -7050,8 +7155,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/creation-or-modification-of-domain-backup-dpapi-private-key-vo3y5FhcAn",
     "log_source": "windows",
-    "tuned_at": "2026-12-10T16:08:57+02:00",
+    "tuned_at": "2026-12-14T01:50:54+02:00",
     "history": [
+      {
+        "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
+        "date": "2026-12-14T01:50:54+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "c31a05e0ba4e2337dbaa794ae849170b6c9bc2a2",
         "date": "2026-12-10T16:08:57+02:00",
@@ -7100,8 +7210,8 @@
     ]
   },
   {
-    "name": "ARTEX-WIN-01a \u00e2\u20ac\u201c Database service runs suspicious commands through cmd.exe",
-    "id": "artex-win-01a-\u00e2-database-service-runs-suspicious-commands-through-cmd-exe-2b4c7840",
+    "name": "ARTEX-WIN-01a \u2013 Database service runs suspicious commands through cmd.exe",
+    "id": "artex-win-01a-database-service-runs-suspicious-commands-through-cmd-exe-5089bf1a",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -7110,8 +7220,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/artex-win-01a-database-service-runs-suspicious-commands-through-cmdexe-nI5kMbXO2v",
     "log_source": "windows",
-    "tuned_at": "2026-12-10T16:08:57+02:00",
+    "tuned_at": "2026-12-14T01:50:54+02:00",
     "history": [
+      {
+        "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
+        "date": "2026-12-14T01:50:54+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "c31a05e0ba4e2337dbaa794ae849170b6c9bc2a2",
         "date": "2026-12-10T16:08:57+02:00",
@@ -7950,8 +8065,8 @@
     ]
   },
   {
-    "name": "ARTEX-WIN-01b \u00e2\u20ac\u201c Database service directly starts PowerShell, a LOLBin or a discovery tool",
-    "id": "artex-win-01b-\u00e2-database-service-directly-starts-powershell-a-lolbin-or-a-discovery-tool-2e4c7cf9",
+    "name": "ARTEX-WIN-01b \u2013 Database service directly starts PowerShell, a LOLBin or a discovery tool",
+    "id": "artex-win-01b-database-service-directly-starts-powershell-a-lolbin-or-a-discovery-tool-4f89bd87",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -7960,8 +8075,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/artex-win-01b-database-service-directly-starts-powershell-a-lolbin-or-a-discovery-tool-l6IJPhmtdD",
     "log_source": "windows",
-    "tuned_at": "2026-12-10T16:08:57+02:00",
+    "tuned_at": "2026-12-14T01:50:54+02:00",
     "history": [
+      {
+        "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
+        "date": "2026-12-14T01:50:54+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "c31a05e0ba4e2337dbaa794ae849170b6c9bc2a2",
         "date": "2026-12-10T16:08:57+02:00",
@@ -8801,7 +8921,7 @@
   },
   {
     "name": "IIS app pool account starting a SYSTEM process (Potato-style escalation)",
-    "id": "iis-app-pool-account-starting-a-system-process-potato-style-escalation-2d4c7b66",
+    "id": "iis-app-pool-account-starting-a-system-process-potato-style-escalation-4e89bbf4",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -8826,7 +8946,7 @@
   },
   {
     "name": "IIS module installed from a DLL outside inetsrv",
-    "id": "iis-module-installed-from-a-dll-outside-inetsrv-384c8cb7",
+    "id": "iis-module-installed-from-a-dll-outside-inetsrv-4589adc9",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -8856,7 +8976,7 @@
   },
   {
     "name": "Cryptominer command line",
-    "id": "cryptominer-command-line-374c8b24",
+    "id": "cryptominer-command-line-4489ac36",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -8865,11 +8985,36 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/cryptominer-command-line-48HOvHNkKz",
     "log_source": "windows",
-    "tuned_at": "2026-12-10T16:08:57+02:00",
+    "tuned_at": "2026-12-14T01:50:54+02:00",
     "history": [
+      {
+        "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
+        "date": "2026-12-14T01:50:54+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "c31a05e0ba4e2337dbaa794ae849170b6c9bc2a2",
         "date": "2026-12-10T16:08:57+02:00",
+        "message": "Update windows.json"
+      }
+    ]
+  },
+  {
+    "name": "Suspicious Process Started via WMI",
+    "id": "suspicious-process-started-via-wmi-c786a8d8",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "to_string(event.code) == '4688' && (ends_with(to_string(winlog.event_data.ParentProcessName), 'WmiPrvSE.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'wmiprvse.exe') || ends_with(to_string(winlog.event_data.ParentProcessName), 'WMIPRVSE.EXE')) && (ends_with(to_string(winlog.event_data.NewProcessName), 'rundll32.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'regsvr32.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'mshta.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'wscript.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'cscript.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'bitsadmin.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'certutil.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'curl.exe') || contains(to_string(winlog.event_data.NewProcessName), '\\\\ProgramData\\\\') || contains(to_string(winlog.event_data.NewProcessName), '\\\\Users\\\\Public\\\\') || contains(to_string(winlog.event_data.NewProcessName), '\\\\Windows\\\\Temp\\\\') || contains(to_string(winlog.event_data.NewProcessName), '\\\\AppData\\\\') || ((ends_with(to_string(winlog.event_data.NewProcessName), 'cmd.exe') || ends_with(to_string(winlog.event_data.NewProcessName), 'powershell.exe')) && (contains(to_string(winlog.event_data.CommandLine), '-enc') || contains(to_string(winlog.event_data.CommandLine), ' -e ') || contains(to_string(winlog.event_data.CommandLine), 'FromBase64String') || contains(to_string(winlog.event_data.CommandLine), 'DownloadString') || contains(to_string(winlog.event_data.CommandLine), 'DownloadFile') || contains(to_string(winlog.event_data.CommandLine), 'Net.WebClient') || contains(to_string(winlog.event_data.CommandLine), 'IEX') || contains(to_string(winlog.event_data.CommandLine), 'iex') || contains(to_string(winlog.event_data.CommandLine), 'http') || contains(to_string(winlog.event_data.CommandLine), '127.0.0.1\\\\ADMIN$')))) && !contains(to_string(winlog.event_data.NewProcessName), '\\\\ProgramData\\\\Microsoft\\\\') && !((starts_with(to_string(winlog.event_data.NewProcessName), 'C:\\\\Windows\\\\Temp\\\\') || starts_with(to_string(winlog.event_data.NewProcessName), 'C:\\\\Windows\\\\TEMP\\\\')) && ends_with(to_string(winlog.event_data.NewProcessName), '\\\\DismHost.exe'))",
+    "version": "1.0",
+    "path": "rules/detection/high/windows.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/suspicious-process-started-via-wmi-6o6AV59B9T",
+    "log_source": "windows",
+    "tuned_at": "2026-12-14T01:50:54+02:00",
+    "history": [
+      {
+        "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
+        "date": "2026-12-14T01:50:54+02:00",
         "message": "Update windows.json"
       },
       {
@@ -8880,8 +9025,33 @@
     ]
   },
   {
+    "name": "FortiGate Administrator Login [Audit]",
+    "id": "fortigate-administrator-login-audit-75e5f655",
+    "type": "detection",
+    "severity": "info",
+    "description": "",
+    "expression": "\"cybersift.parser.vendor\" == 'Fortigate' && to_string(action)=='login'",
+    "version": "1.0",
+    "path": "rules/detection/info/fortigate.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/fortigate-administrator-login-audit-nGeDriBcm3",
+    "log_source": "syslog",
+    "tuned_at": "2026-12-14T15:09:01+01:00",
+    "history": [
+      {
+        "commit": "f137d4b80d3a930874d0f4dec1f989ccf84a9679",
+        "date": "2026-12-14T15:09:01+01:00",
+        "message": "Fix escape characters in FortiGate JSON expression"
+      },
+      {
+        "commit": "f41133e93d28ecffcecd2971d03868b14d817d6b",
+        "date": "2026-12-14T14:36:47+01:00",
+        "message": "Add FortiGate Administrator Login audit rule"
+      }
+    ]
+  },
+  {
     "name": "Failed command",
-    "id": "failed-command-f6a8c908",
+    "id": "failed-command-b58a1906",
     "type": "detection",
     "severity": "info",
     "description": "",
@@ -8906,7 +9076,7 @@
   },
   {
     "name": "Local Administrator Activity",
-    "id": "local-administrator-activity-48cb41dd",
+    "id": "local-administrator-activity-5af32fcb",
     "type": "detection",
     "severity": "info",
     "description": "",
@@ -8936,7 +9106,7 @@
   },
   {
     "name": "NTLM V1 Detected",
-    "id": "ntlm-v1-detected-47cb404a",
+    "id": "ntlm-v1-detected-59f32e38",
     "type": "detection",
     "severity": "info",
     "description": "",
@@ -8966,7 +9136,7 @@
   },
   {
     "name": "Entra ID Correct Password Sign-In Blocked by Conditional Access",
-    "id": "entra-id-correct-password-sign-in-blocked-by-conditional-access-f716f210",
+    "id": "entra-id-correct-password-sign-in-blocked-by-conditional-access-66f5d16c",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -8986,7 +9156,7 @@
   },
   {
     "name": "DUO - New MFA User or Device Self-Enrollment Activity",
-    "id": "duo-new-mfa-user-or-device-self-enrollment-activity-cf78abe8",
+    "id": "duo-new-mfa-user-or-device-self-enrollment-activity-e874cddc",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9005,8 +9175,28 @@
     ]
   },
   {
+    "name": "FortiGate Administrative Configuration Change",
+    "id": "fortigate-administrative-configuration-change-42a44031",
+    "type": "detection",
+    "severity": "low",
+    "description": "",
+    "expression": "(\"cybersift.parser.vendor\" == 'Fortigate' && (to_string(logid)=='0100032102' || to_string(logid)=='0100044547'))",
+    "version": "1.0",
+    "path": "rules/detection/low/fortigate.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/fortigate-administrative-configuration-change-sT4ilsNQ45",
+    "log_source": "syslog",
+    "tuned_at": "2026-12-14T16:04:59+01:00",
+    "history": [
+      {
+        "commit": "1ffc25227f9f2bcc650b070c0f6eb00e593cdadb",
+        "date": "2026-12-14T16:04:59+01:00",
+        "message": "Add FortiGate configuration change detection rule"
+      }
+    ]
+  },
+  {
     "name": "Google Drive Internet-Accessible File Shared",
-    "id": "google-drive-internet-accessible-file-shared-16a12d27",
+    "id": "google-drive-internet-accessible-file-shared-68f2807b",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9041,7 +9231,7 @@
   },
   {
     "name": "Google Workspace - Security Investigation Initiated by Admin",
-    "id": "google-workspace-security-investigation-initiated-by-admin-15a12b94",
+    "id": "google-workspace-security-investigation-initiated-by-admin-67f27ee8",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9066,7 +9256,7 @@
   },
   {
     "name": "Execution of SELinux Status Check Command",
-    "id": "execution-of-selinux-status-check-command-3af3eb36",
+    "id": "execution-of-selinux-status-check-command-776a366a",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9091,7 +9281,7 @@
   },
   {
     "name": "SSH to public IP",
-    "id": "ssh-to-public-ip-9327797b",
+    "id": "ssh-to-public-ip-f9784f97",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9121,7 +9311,7 @@
   },
   {
     "name": "RDP from public IP",
-    "id": "rdp-from-public-ip-922777e8",
+    "id": "rdp-from-public-ip-f8784e04",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9151,7 +9341,7 @@
   },
   {
     "name": "SMB from public IP",
-    "id": "smb-from-public-ip-95277ca1",
+    "id": "smb-from-public-ip-fb7852bd",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9181,7 +9371,7 @@
   },
   {
     "name": "Failure Interactive Logon from Public IP",
-    "id": "failure-interactive-logon-from-public-ip-16db801b",
+    "id": "failure-interactive-logon-from-public-ip-308aefdf",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9206,7 +9396,7 @@
   },
   {
     "name": "New Windows Account Created",
-    "id": "new-windows-account-created-15db7e88",
+    "id": "new-windows-account-created-2f8aee4c",
     "type": "detection",
     "severity": "low",
     "description": "",
@@ -9231,7 +9421,7 @@
   },
   {
     "name": "AWS - Local User Created Outside Identity Provider",
-    "id": "aws-local-user-created-outside-identity-provider-55f087dc",
+    "id": "aws-local-user-created-outside-identity-provider-868e4eba",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9256,7 +9446,7 @@
   },
   {
     "name": "AWS - S3 Bucket Deleted",
-    "id": "aws-s3-bucket-deleted-56f0896f",
+    "id": "aws-s3-bucket-deleted-878e504d",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9281,7 +9471,7 @@
   },
   {
     "name": "AWS API Activity from Uncommon S3 Client",
-    "id": "aws-api-activity-from-uncommon-s3-client-57f08b02",
+    "id": "aws-api-activity-from-uncommon-s3-client-848e4b94",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9306,7 +9496,7 @@
   },
   {
     "name": "AWS Account Discovery By Rare User",
-    "id": "aws-account-discovery-by-rare-user-58f08c95",
+    "id": "aws-account-discovery-by-rare-user-858e4d27",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9331,7 +9521,7 @@
   },
   {
     "name": "AWS Suspicious User Agent Fingerprint",
-    "id": "aws-suspicious-user-agent-fingerprint-51f08190",
+    "id": "aws-suspicious-user-agent-fingerprint-828e486e",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9361,7 +9551,7 @@
   },
   {
     "name": "AWS IAM Potential Backdoor User Keys",
-    "id": "aws-iam-potential-backdoor-user-keys-52f08323",
+    "id": "aws-iam-potential-backdoor-user-keys-838e4a01",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9386,7 +9576,7 @@
   },
   {
     "name": "Entra ID Service Principal Credentials Created by Unusual User",
-    "id": "entra-id-service-principal-credentials-created-by-unusual-user-09b7760f",
+    "id": "entra-id-service-principal-credentials-created-by-unusual-user-fe4c2af1",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9406,7 +9596,7 @@
   },
   {
     "name": "Cloudflare - DNS Record Deletion",
-    "id": "cloudflare-dns-record-deletion-fe6ff0fc",
+    "id": "cloudflare-dns-record-deletion-f646effe",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9426,7 +9616,7 @@
   },
   {
     "name": "CyberArk - Show Password Action Detected",
-    "id": "cyberark-show-password-action-detected-b76e170c",
+    "id": "cyberark-show-password-action-detected-8aacc342",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9446,7 +9636,7 @@
   },
   {
     "name": "DUO - Low Trust Authentication Assessment",
-    "id": "duo-low-trust-authentication-assessment-a3c6b057",
+    "id": "duo-low-trust-authentication-assessment-cc5b6eb1",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9466,7 +9656,7 @@
   },
   {
     "name": "F5 - Policy Misconfiguration - Malicious Traffic Permitted",
-    "id": "f5-policy-misconfiguration-malicious-traffic-permitted-4574b3ee",
+    "id": "f5-policy-misconfiguration-malicious-traffic-permitted-da533804",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9486,7 +9676,7 @@
   },
   {
     "name": "Google Workspace Suspicious Login (Success)",
-    "id": "google-workspace-suspicious-login-success-eef8b4da",
+    "id": "google-workspace-suspicious-login-success-6b003508",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9521,7 +9711,7 @@
   },
   {
     "name": "Google Workspace 2SV Policy Disabled",
-    "id": "google-workspace-2sv-policy-disabled-eff8b66d",
+    "id": "google-workspace-2sv-policy-disabled-6c00369b",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9546,7 +9736,7 @@
   },
   {
     "name": "Application Added to Google Workspace Domain",
-    "id": "application-added-to-google-workspace-domain-ecf8b1b4",
+    "id": "application-added-to-google-workspace-domain-6d00382e",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9566,7 +9756,7 @@
   },
   {
     "name": "Application Removed from Blocklist in Google Workspace",
-    "id": "application-removed-from-blocklist-in-google-workspace-edf8b347",
+    "id": "application-removed-from-blocklist-in-google-workspace-6e0039c1",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9586,7 +9776,7 @@
   },
   {
     "name": "Domain Added to Google Workspace Trusted Domains",
-    "id": "domain-added-to-google-workspace-trusted-domains-eaf8ae8e",
+    "id": "domain-added-to-google-workspace-trusted-domains-6f003b54",
     "type": "detection",
     "severity": "high",
     "description": "",
@@ -9611,7 +9801,7 @@
   },
   {
     "name": "External User Added to Google Workspace Group",
-    "id": "external-user-added-to-google-workspace-group-ebf8b021",
+    "id": "external-user-added-to-google-workspace-group-70003ce7",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9631,7 +9821,7 @@
   },
   {
     "name": "Google Workspace Bitlocker Setting Disabled",
-    "id": "google-workspace-bitlocker-setting-disabled-e8f8ab68",
+    "id": "google-workspace-bitlocker-setting-disabled-71003e7a",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9651,7 +9841,7 @@
   },
   {
     "name": "Google Workspace Custom Admin Role Created",
-    "id": "google-workspace-custom-admin-role-created-e9f8acfb",
+    "id": "google-workspace-custom-admin-role-created-7200400d",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9676,7 +9866,7 @@
   },
   {
     "name": "Google Workspace MFA Enforcement Disabled",
-    "id": "google-workspace-mfa-enforcement-disabled-e6f8a842",
+    "id": "google-workspace-mfa-enforcement-disabled-63002870",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9701,7 +9891,7 @@
   },
   {
     "name": "Google Workspace API Access Granted via Domain-Wide Delegation",
-    "id": "google-workspace-api-access-granted-via-domain-wide-delegation-e7f8a9d5",
+    "id": "google-workspace-api-access-granted-via-domain-wide-delegation-64002a03",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9726,7 +9916,7 @@
   },
   {
     "name": "Google Drive Internet-Accessible Sensitive File Shared",
-    "id": "google-drive-internet-accessible-sensitive-file-shared-21871467",
+    "id": "google-drive-internet-accessible-sensitive-file-shared-af560f31",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9751,7 +9941,7 @@
   },
   {
     "name": "Sudo Execution of Account and Credential Utilities",
-    "id": "sudo-execution-of-account-and-credential-utilities-66a58e21",
+    "id": "sudo-execution-of-account-and-credential-utilities-5f89cbe3",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9776,7 +9966,7 @@
   },
   {
     "name": "Executable Shell Script Creation",
-    "id": "executable-shell-script-creation-65a58c8e",
+    "id": "executable-shell-script-creation-5e89ca50",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9806,7 +9996,7 @@
   },
   {
     "name": "Suspicious Linux Local Enumeration",
-    "id": "suspicious-linux-local-enumeration-64a58afb",
+    "id": "suspicious-linux-local-enumeration-6189cf09",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9831,7 +10021,7 @@
   },
   {
     "name": "Linux Find Command Enumerating SUID, SGID, or Sticky Bit Files",
-    "id": "linux-find-command-enumerating-suid-sgid-or-sticky-bit-files-63a58968",
+    "id": "linux-find-command-enumerating-suid-sgid-or-sticky-bit-files-6089cd76",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9856,7 +10046,7 @@
   },
   {
     "name": "Suspicious JSP File Creation or Modification in Web-Accessible Directory",
-    "id": "suspicious-jsp-file-creation-or-modification-in-web-accessible-directory-6aa5946d",
+    "id": "suspicious-jsp-file-creation-or-modification-in-web-accessible-directory-6389d22f",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9881,7 +10071,7 @@
   },
   {
     "name": "Direct Modification or Overwrite of Sensitive Authentication Files",
-    "id": "direct-modification-or-overwrite-of-sensitive-authentication-files-69a592da",
+    "id": "direct-modification-or-overwrite-of-sensitive-authentication-files-6289d09c",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9906,7 +10096,7 @@
   },
   {
     "name": "Linux Process Hooking via GDB",
-    "id": "linux-process-hooking-via-gdb-68a59147",
+    "id": "linux-process-hooking-via-gdb-6589d555",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9936,7 +10126,7 @@
   },
   {
     "name": "O365 Inbox Rule Created or Modified",
-    "id": "o365-inbox-rule-created-or-modified-f9f0fa00",
+    "id": "o365-inbox-rule-created-or-modified-925b3d66",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -9966,7 +10156,7 @@
   },
   {
     "name": "O365 Exchange Anti-Phish Policy Deletion",
-    "id": "o365-exchange-anti-phish-policy-deletion-faf0fb93",
+    "id": "o365-exchange-anti-phish-policy-deletion-935b3ef9",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10001,7 +10191,7 @@
   },
   {
     "name": "O365 Exchange DLP Policy Removed",
-    "id": "o365-exchange-dlp-policy-removed-fbf0fd26",
+    "id": "o365-exchange-dlp-policy-removed-905b3a40",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10031,7 +10221,7 @@
   },
   {
     "name": "O365 Copilot Jailbreak Attempt Detected",
-    "id": "o365-copilot-jailbreak-attempt-detected-fcf0feb9",
+    "id": "o365-copilot-jailbreak-attempt-detected-915b3bd3",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10066,7 +10256,7 @@
   },
   {
     "name": "O365 Sharepoint Operation from a threat IP",
-    "id": "o365-sharepoint-operation-from-a-threat-ip-fdf1004c",
+    "id": "o365-sharepoint-operation-from-a-threat-ip-965b43b2",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10096,7 +10286,7 @@
   },
   {
     "name": "Potential Data Leak - Dropbox Usage",
-    "id": "potential-data-leak-dropbox-usage-50790ebe",
+    "id": "potential-data-leak-dropbox-usage-55853ce8",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10121,7 +10311,7 @@
   },
   {
     "name": "SMB to public IP",
-    "id": "smb-to-public-ip-51791051",
+    "id": "smb-to-public-ip-56853e7b",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10156,7 +10346,7 @@
   },
   {
     "name": "Threat Intel: Filtered MISP Feed Hit",
-    "id": "threat-intel-filtered-misp-feed-hit-4e790b98",
+    "id": "threat-intel-filtered-misp-feed-hit-5785400e",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10181,7 +10371,7 @@
   },
   {
     "name": "Non-existent user login",
-    "id": "non-existent-user-login-e4eb25d0",
+    "id": "non-existent-user-login-88bdb192",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10216,7 +10406,7 @@
   },
   {
     "name": "Abnormal Login Source Workstation First Time Seen",
-    "id": "abnormal-login-source-workstation-first-time-seen-e5eb2763",
+    "id": "abnormal-login-source-workstation-first-time-seen-89bdb325",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10246,7 +10436,7 @@
   },
   {
     "name": "Abnormal Login Source Workstation Rarely Seen",
-    "id": "abnormal-login-source-workstation-rarely-seen-e6eb28f6",
+    "id": "abnormal-login-source-workstation-rarely-seen-86bdae6c",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10286,7 +10476,7 @@
   },
   {
     "name": "High Privilege User Login",
-    "id": "high-privilege-user-login-e7eb2a89",
+    "id": "high-privilege-user-login-87bdafff",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10316,7 +10506,7 @@
   },
   {
     "name": "Possible Lateral Movement",
-    "id": "possible-lateral-movement-e8eb2c1c",
+    "id": "possible-lateral-movement-84bdab46",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10346,7 +10536,7 @@
   },
   {
     "name": "Possible NTLM Relay",
-    "id": "possible-ntlm-relay-e9eb2daf",
+    "id": "possible-ntlm-relay-85bdacd9",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10376,7 +10566,7 @@
   },
   {
     "name": "Abnormal Login Source Workstation",
-    "id": "abnormal-login-source-workstation-eaeb2f42",
+    "id": "abnormal-login-source-workstation-82bda820",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10426,7 +10616,7 @@
   },
   {
     "name": "Disabled User Activity",
-    "id": "disabled-user-activity-ebeb30d5",
+    "id": "disabled-user-activity-83bda9b3",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10461,7 +10651,7 @@
   },
   {
     "name": "nltest Enumeration",
-    "id": "nltest-enumeration-eceb3268",
+    "id": "nltest-enumeration-90bdbe2a",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10506,7 +10696,7 @@
   },
   {
     "name": "The security log is now full",
-    "id": "the-security-log-is-now-full-edeb33fb",
+    "id": "the-security-log-is-now-full-91bdbfbd",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10536,7 +10726,7 @@
   },
   {
     "name": "High Risk Binary Executed with Admin Privilege",
-    "id": "high-risk-binary-executed-with-admin-privilege-442ee7a9",
+    "id": "high-risk-binary-executed-with-admin-privilege-eaa0ea0f",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10576,7 +10766,7 @@
   },
   {
     "name": "Windows Account Set to Password Never Expires",
-    "id": "windows-account-set-to-password-never-expires-432ee616",
+    "id": "windows-account-set-to-password-never-expires-e9a0e87c",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10606,7 +10796,7 @@
   },
   {
     "name": "Successful Interactive Logon from Public IP",
-    "id": "successful-interactive-logon-from-public-ip-422ee483",
+    "id": "successful-interactive-logon-from-public-ip-eca0ed35",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10631,7 +10821,7 @@
   },
   {
     "name": "Windows whoami Privilege Discovery",
-    "id": "windows-whoami-privilege-discovery-412ee2f0",
+    "id": "windows-whoami-privilege-discovery-eba0eba2",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10661,7 +10851,7 @@
   },
   {
     "name": "Local Administrators Group Enumeration",
-    "id": "local-administrators-group-enumeration-482eedf5",
+    "id": "local-administrators-group-enumeration-e6a0e3c3",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10686,7 +10876,7 @@
   },
   {
     "name": "Potential Registry Run Key Persistence",
-    "id": "potential-registry-run-key-persistence-472eec62",
+    "id": "potential-registry-run-key-persistence-e5a0e230",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10711,7 +10901,7 @@
   },
   {
     "name": "Windows Netsh PortProxy Tunnel Configuration",
-    "id": "windows-netsh-portproxy-tunnel-configuration-462eeacf",
+    "id": "windows-netsh-portproxy-tunnel-configuration-e8a0e6e9",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10736,7 +10926,7 @@
   },
   {
     "name": "Active Directory Group Modification by SYSTEM",
-    "id": "active-directory-group-modification-by-system-452ee93c",
+    "id": "active-directory-group-modification-by-system-e7a0e556",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10766,7 +10956,7 @@
   },
   {
     "name": "Access to a Sensitive LDAP Attribute",
-    "id": "access-to-a-sensitive-ldap-attribute-4c2ef441",
+    "id": "access-to-a-sensitive-ldap-attribute-f2a0f6a7",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10791,7 +10981,7 @@
   },
   {
     "name": "GPO Access by Non-Admin User",
-    "id": "gpo-access-by-non-admin-user-4b2ef2ae",
+    "id": "gpo-access-by-non-admin-user-f1a0f514",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10816,7 +11006,7 @@
   },
   {
     "name": "Shell or admin tool reading web, cloud or SSH secrets",
-    "id": "shell-or-admin-tool-reading-web-cloud-or-ssh-secrets-4a312fb2",
+    "id": "shell-or-admin-tool-reading-web-cloud-or-ssh-secrets-78997ad4",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10846,7 +11036,7 @@
   },
   {
     "name": "IIS Worker Process Compiling VB.NET Code (Possible NemesIIS Exploitation)",
-    "id": "iis-worker-process-compiling-vb-net-code-possible-nemesiis-exploitation-4b313145",
+    "id": "iis-worker-process-compiling-vb-net-code-possible-nemesiis-exploitation-79997c67",
     "type": "detection",
     "severity": "medium",
     "description": "",
@@ -10871,8 +11061,8 @@
   },
   {
     "name": "Common DNS Servers",
-    "id": "common-dns-servers-d49d5bb8",
-    "type": "detection",
+    "id": "common-dns-servers-b4d9b3eb",
+    "type": "filtering",
     "severity": "info",
     "description": "",
     "expression": "contains(['8.8.8.8', '4.2.2.2', '4.2.2.1', '8.8.4.4', '1.0.0.1', '1.1.1.1', '1.1.1.2', '1.1.1.3', '1.0.0.2', '1.0.0.3'], DestinationAddress)",
@@ -10906,8 +11096,8 @@
   },
   {
     "name": "Link Local Traffic",
-    "id": "link-local-traffic-d59d5d4b",
-    "type": "detection",
+    "id": "link-local-traffic-b3d9b258",
+    "type": "filtering",
     "severity": "info",
     "description": "",
     "expression": "DestinationAddress=='169.254.255.255'",
@@ -10931,8 +11121,8 @@
   },
   {
     "name": "COM Server application events 10016",
-    "id": "com-server-application-events-10016-dc353602",
-    "type": "detection",
+    "id": "com-server-application-events-10016-6768a06b",
+    "type": "filtering",
     "severity": "info",
     "description": "",
     "expression": "event.code=='10016'",
