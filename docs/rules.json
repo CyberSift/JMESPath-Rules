@@ -1980,13 +1980,18 @@
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.parser.vendor == 'Netscaler_ADC' && cybersift.netscaler.SubCategory == 'CMD_EXECUTED' && (contains(to_string(cybersift.netscaler.Message), 'system user') || contains(to_string(cybersift.netscaler.Message), 'system group') || contains(to_string(cybersift.netscaler.Message), 'system cmdPolicy')) && !(contains(to_string(cybersift.netscaler.Message), 'show system user') || contains(to_string(cybersift.netscaler.Message), 'show system group') || contains(to_string(cybersift.netscaler.Message), 'show system cmdPolicy'))",
+    "expression": "\"cybersift.parser.vendor\" == 'Netscaler_ADC' && cybersift.netscaler.SubCategory == 'CMD_EXECUTED' && (contains(to_string(cybersift.netscaler.Message), 'system user') || contains(to_string(cybersift.netscaler.Message), 'system group') || contains(to_string(cybersift.netscaler.Message), 'system cmdPolicy')) && !(contains(to_string(cybersift.netscaler.Message), 'show system user') || contains(to_string(cybersift.netscaler.Message), 'show system group') || contains(to_string(cybersift.netscaler.Message), 'show system cmdPolicy'))",
     "version": "1.0",
     "path": "rules/detection/high/netscaler.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/netscaler-adc-administrative-user-group-or-command-policy-modified-8vKaN8DFzB",
     "log_source": "syslog",
-    "tuned_at": "2026-10-03T15:46:39+03:00",
+    "tuned_at": "2026-12-14T16:51:54+01:00",
     "history": [
+      {
+        "commit": "e5110bee915f4a9fdae3c92cf5f3932f876f0dde",
+        "date": "2026-12-14T16:51:54+01:00",
+        "message": "Fix expression syntax in netscaler.json rules"
+      },
       {
         "commit": "6174b8df0687947aafdc22d64af1055a34625f26",
         "date": "2026-10-03T15:46:39+03:00",
@@ -2010,13 +2015,18 @@
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "cybersift.netscaler.SubCategory == 'SSL_HANDSHAKE_FAILURE' && contains(to_string(cybersift.netscaler.Message), 'DTLSv1.0') && contains(to_string(cybersift.netscaler.Message), 'Handshake failure-Internal Error')",
+    "expression": "\"cybersift.parser.vendor\" == 'Netscaler_ADC' && cybersift.netscaler.SubCategory == 'SSL_HANDSHAKE_FAILURE' && contains(to_string(cybersift.netscaler.Message), 'DTLSv1.0') && contains(to_string(cybersift.netscaler.Message), 'Handshake failure-Internal Error')",
     "version": "1.0",
     "path": "rules/detection/high/netscaler.json",
     "reference": "https://outline.cybersift.io/s/32a543cd-f821-4ce6-a9ba-b5ee96e7f75f",
     "log_source": "syslog",
-    "tuned_at": "2026-10-03T15:28:52+03:00",
+    "tuned_at": "2026-12-14T16:51:54+01:00",
     "history": [
+      {
+        "commit": "e5110bee915f4a9fdae3c92cf5f3932f876f0dde",
+        "date": "2026-12-14T16:51:54+01:00",
+        "message": "Fix expression syntax in netscaler.json rules"
+      },
       {
         "commit": "f8c5653a670ad572df9fadad7b30b0d007f2d5f7",
         "date": "2026-10-03T15:28:52+03:00",
@@ -3520,13 +3530,18 @@
     "type": "detection",
     "severity": "high",
     "description": "",
-    "expression": "(contains(to_string(winlog.event_data.ParentProcessName), 'powershell.exe') || contains(to_string(winlog.event_data.NewProcessName), 'powershell.exe') || contains(to_string(winlog.event_data.ProcessName), 'powershell.exe') || contains(to_string(winlog.event_data.CommandLine), 'powershell')) && (contains(to_string(winlog.event_data.CommandLine), 'IEX') || contains(to_string(winlog.event_data.CommandLine), 'iex') || contains(to_string(winlog.event_data.CommandLine), 'Invoke-WebRequest') || contains(to_string(winlog.event_data.CommandLine), 'DownloadString') || contains(to_string(winlog.event_data.CommandLine), 'curl') || contains(to_string(winlog.event_data.CommandLine), 'wget') || contains(to_string(winlog.event_data.CommandLine), 'certutil') || contains(to_string(winlog.event_data.CommandLine), 'Net.WebClient'))",
+    "expression": "(contains(to_string(winlog.event_data.ParentProcessName), 'powershell.exe') || contains(to_string(winlog.event_data.NewProcessName), 'powershell.exe') || contains(to_string(winlog.event_data.ProcessName), 'powershell.exe') || contains(to_string(winlog.event_data.CommandLine), 'powershell')) && (contains(to_string(winlog.event_data.CommandLine), 'IEX') || contains(to_string(winlog.event_data.CommandLine), 'iex') || contains(to_string(winlog.event_data.CommandLine), 'Invoke-WebRequest') || contains(to_string(winlog.event_data.CommandLine), 'DownloadString') || contains(to_string(winlog.event_data.CommandLine), 'curl') || contains(to_string(winlog.event_data.CommandLine), 'wget') || contains(to_string(winlog.event_data.CommandLine), 'certutil') || contains(to_string(winlog.event_data.CommandLine), 'Net.WebClient')) && !(contains(to_string(winlog.event_data.ParentProcessName), 'powershell.exe') && contains(to_string(winlog.event_data.NewProcessName), 'Microsoft.NET') && contains(to_string(winlog.event_data.NewProcessName), 'csc.exe') && contains(to_string(winlog.event_data.CommandLine), '/noconfig /fullpaths') && contains(to_string(winlog.event_data.CommandLine), '.cmdline'))",
     "version": "1.0",
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/powershell-remote-code-execution-via-web-clients-dFG6Gl5vlI",
     "log_source": "windows",
-    "tuned_at": "2026-09-07T15:38:32+02:00",
+    "tuned_at": "2026-12-22T11:14:08+02:00",
     "history": [
+      {
+        "commit": "9bd48aa9db54ed86adbf84e058387b91f2020419",
+        "date": "2026-12-22T11:14:08+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "878ceb548574f999c0c9090aff5f4b87a68fa676",
         "date": "2026-09-07T15:38:32+02:00",
@@ -5310,8 +5325,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/engineering/doc/credential-file-and-apppath-access-potential-amadey-cred-stealer-xAbTYdLyhG",
     "log_source": "windows",
-    "tuned_at": "2026-12-14T01:50:54+02:00",
+    "tuned_at": "2026-12-22T11:14:08+02:00",
     "history": [
+      {
+        "commit": "9bd48aa9db54ed86adbf84e058387b91f2020419",
+        "date": "2026-12-22T11:14:08+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
         "date": "2026-12-14T01:50:54+02:00",
@@ -7220,8 +7240,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/artex-win-01a-database-service-runs-suspicious-commands-through-cmdexe-nI5kMbXO2v",
     "log_source": "windows",
-    "tuned_at": "2026-12-14T01:50:54+02:00",
+    "tuned_at": "2026-12-22T11:14:08+02:00",
     "history": [
+      {
+        "commit": "9bd48aa9db54ed86adbf84e058387b91f2020419",
+        "date": "2026-12-22T11:14:08+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
         "date": "2026-12-14T01:50:54+02:00",
@@ -8075,8 +8100,13 @@
     "path": "rules/detection/high/windows.json",
     "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/artex-win-01b-database-service-directly-starts-powershell-a-lolbin-or-a-discovery-tool-l6IJPhmtdD",
     "log_source": "windows",
-    "tuned_at": "2026-12-14T01:50:54+02:00",
+    "tuned_at": "2026-12-22T11:14:08+02:00",
     "history": [
+      {
+        "commit": "9bd48aa9db54ed86adbf84e058387b91f2020419",
+        "date": "2026-12-22T11:14:08+02:00",
+        "message": "Update windows.json"
+      },
       {
         "commit": "9e333cc22be0937fdc85734b2cab3656e6749dd7",
         "date": "2026-12-14T01:50:54+02:00",
