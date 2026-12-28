@@ -3355,6 +3355,41 @@
     ]
   },
   {
+    "name": "Possible ARTEX AI Pen-Testing Tool User Agent Detected",
+    "id": "possible-artex-ai-pen-testing-tool-user-agent-detected-fa5af67a",
+    "type": "detection",
+    "severity": "high",
+    "description": "",
+    "expression": "contains(to_string(http_agent), 'artex') || contains(to_string(http_agent), 'ArtEx') || contains(to_string(http_agent), 'ARTEX') || contains(to_string(http_agent), 'Artex') || starts_with(to_string(http_agent), 'norma/') || contains(to_string(http_agent), 'scopeweaver') || contains(to_string(http_agent), 'ScopeWeaver') || contains(to_string(http_agent), 'spa-api-recon') || contains(to_string(http_agent), 'antifox-enrich/') || contains(to_string(http_agent), 'hexstrike-') || contains(to_string(http_agent), 'HexStrike-') || contains(to_string(http_agent), 'cyberstrikeai') || contains(to_string(http_agent), 'CyberStrikeAI')",
+    "version": "1.0",
+    "path": "rules/detection/high/waf.json",
+    "reference": "https://outline.cybersift.io/s/0c6fa9e4-fae7-410b-8f1c-ef97fe81ac49/doc/possible-artex-ai-pen-testing-tool-user-agent-detected-aPqsK22VEJ",
+    "log_source": "syslog",
+    "tuned_at": "2026-12-28T20:48:33+02:00",
+    "history": [
+      {
+        "commit": "4e8c862749954e16a034910f1d5b195e7e1273aa",
+        "date": "2026-12-28T20:48:33+02:00",
+        "message": "Update waf.json"
+      },
+      {
+        "commit": "5cc7f18efa258c7cd521be664b2c796be345b82f",
+        "date": "2026-12-28T11:19:32+02:00",
+        "message": "Update waf.json"
+      },
+      {
+        "commit": "1ab82e45bcc6a261cb8a649eeb99acdfe59ebb18",
+        "date": "2026-12-28T11:12:40+02:00",
+        "message": "Update waf.json"
+      },
+      {
+        "commit": "7e0689ba4355b39d74a03306a2dc8d5c2a4b1cb2",
+        "date": "2026-12-28T12:49:02+05:30",
+        "message": "Create waf.json"
+      }
+    ]
+  },
+  {
     "name": "Non-existent wordlist user login",
     "id": "non-existent-wordlist-user-login-28018ff3",
     "type": "detection",
