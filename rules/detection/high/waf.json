@@ -1,0 +1,9 @@
+[
+  {
+    "title": "Suspicious Norma and ARTEX AI Intent",
+    "expression": "(starts_with(http_agent, 'norma') || starts_with(http_agent, 'artex-enrich') || starts_with(http_agent, 'ARTEX-Assessment'))",
+    "severity": "high",
+    "type": "Waf",
+    "reference": ""
+  }
+]
